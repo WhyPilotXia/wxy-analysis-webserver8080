@@ -1,10 +1,10 @@
-HTTP/1.1 200 OK
-Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-Content-Type: application/json; charset=utf-8
-Expires: Thu, 01 Jan 1970 00:00:00 GMT
-Last-Modified: Sun, 27 Dec 2026 16:20:38 GMT
-X-Trace-Id: 1798388438023522453
-Date: Sun, 27 Dec 2026 16:20:38 GMT
-Content-Length: 225
-
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json; charset=utf-8
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Last-Modified: Sun, 27 Dec 2026 16:20:38 GMT
+X-Trace-Id: 1798388438023522453
+Date: Sun, 27 Dec 2026 16:20:38 GMT
+Content-Length: 225
+
 {"code":0,"message":"success","result":[{"name":"/dev/sda","disk_type":"disk","size":"200G","can_formatting":false,"mount_path":""},{"name":"/dev/sdb","disk_type":"disk","size":"300G","can_formatting":false,"mount_path":""}]}

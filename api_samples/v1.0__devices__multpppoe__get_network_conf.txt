@@ -1,10 +1,10 @@
-HTTP/1.1 200 OK
-Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-Content-Type: application/json; charset=utf-8
-Expires: Thu, 01 Jan 1970 00:00:00 GMT
-Last-Modified: Sun, 27 Dec 2026 16:20:44 GMT
-X-Trace-Id: 1798388444243284643
-Date: Sun, 27 Dec 2026 16:20:44 GMT
-Content-Length: 977
-
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json; charset=utf-8
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Last-Modified: Sun, 27 Dec 2026 16:20:44 GMT
+X-Trace-Id: 1798388444243284643
+Date: Sun, 27 Dec 2026 16:20:44 GMT
+Content-Length: 977
+
 {"code":0,"message":"success","result":{"line_info":[{"tag":"","proto":"dhcp","username":"","password":"","acname":"","servicename":"","vlanid":0,"qinq":"","bandwidth":0,"bandlimit":0,"maxinterval":0,"dialnumber":0,"nic":"eth1","macaddr":"","ipaddr":"","netmask":"","gateway":"","dns1":"","dns2":"","ipaddr6":"","gateway6":"","prefixlen6":0,"disable":false,"delaytime":0,"nodelay":false,"portid":0,"remotevtep":"","vtepipaddr":"","vtepnetmask":"","vni":0,"vport":0,"modifiedtime":"2026-12-26 00:06:44"},{"tag":"","proto":"dhcp","username":"","password":"","acname":"","servicename":"","vlanid":0,"qinq":"","bandwidth":0,"bandlimit":0,"maxinterval":0,"dialnumber":0,"nic":"eth2","macaddr":"","ipaddr":"","netmask":"","gateway":"","dns1":"","dns2":"","ipaddr6":"","gateway6":"","prefixlen6":0,"disable":false,"delaytime":0,"nodelay":false,"portid":0,"remotevtep":"","vtepipaddr":"","vtepnetmask":"","vni":0,"vport":0,"modifiedtime":"2026-12-26 00:06:44"}],"network_type":"dhcp"}}

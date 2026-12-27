@@ -1,10 +1,10 @@
-HTTP/1.1 200 OK
-Cache-Control: no-cache, no-store, max-age=0, must-revalidate
-Content-Type: application/json; charset=utf-8
-Expires: Thu, 01 Jan 1970 00:00:00 GMT
-Last-Modified: Sun, 27 Dec 2026 16:20:38 GMT
-X-Trace-Id: 1798388438353863035
-Date: Sun, 27 Dec 2026 16:20:38 GMT
-Content-Length: 421
-
-{"code":0,"message":"success","result":[{"name":"eth0","speed":"1000Mbps","mac":"00:11:56:20:d2:e8","ip":["192.168.64.134"],"status":"UP","link":"Up","default":true},{"name":"eth1","speed":"1000Mbps","mac":"00:0c:29:ac:ec:57","ip":["192.168.10.142"],"status":"UP","link":"Up","default":false},{"name":"eth2","speed":"1000Mbps","mac":"00:0c:29:ac:ec:61","ip":["192.168.11.106"],"status":"UP","link":"Up","default":false}]}
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json; charset=utf-8
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Last-Modified: Sun, 27 Dec 2026 16:20:38 GMT
+X-Trace-Id: 1798388438353863035
+Date: Sun, 27 Dec 2026 16:20:38 GMT
+Content-Length: 421
+
+{"code":0,"message":"success","result":[{"name":"eth0","speed":"1000Mbps","mac":"<eth0.mac>","ip":["192.168.64.134"],"status":"UP","link":"Up","default":true},{"name":"eth1","speed":"1000Mbps","mac":"<eth1.mac>","ip":["192.168.10.142"],"status":"UP","link":"Up","default":false},{"name":"eth2","speed":"1000Mbps","mac":"<eth2.mac>","ip":["192.168.11.106"],"status":"UP","link":"Up","default":false}]}

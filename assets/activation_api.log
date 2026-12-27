@@ -1,4 +1,4 @@
-[2026-12-26 00:03:39.897] [INFO] [logger_middleware.go:93]  - [2026-12-26 00:03:39] [1798214619880982356]  POST /v1.0/devices/migrate_device map[active_code:xrxK4cTKdfZvdPGHfXZhVJ nonastr:WBKEHTKFPBDMOWOJBSESRYSOIMUAWESH rkey:38263276373872065be9643f1363bf63 sn:<16位SN>]   200 16.120805ms curl/7.29.0 
+[2026-12-26 00:03:39.897] [INFO] [logger_middleware.go:93]  - [2026-12-26 00:03:39] [1798214619880982356]  POST /v1.0/devices/migrate_device map[active_code:<ACTIVE_CODE> nonastr:<NONSTR> rkey:<RKEY> sn:<16位SN>]   200 16.120805ms curl/7.29.0 
 
 [2026-12-26 00:05:49.695] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:49] [1798214749330194582]  GET /    404 365.504713ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
 
