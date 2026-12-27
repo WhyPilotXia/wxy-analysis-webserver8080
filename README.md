@@ -9,9 +9,9 @@
 | 配置   | `activation.conf`：`listen_addr=0.0.0.0:8080`、`activated_report=1`、`data_report_url=http://isvip0xyajs.data.kuiniuca.com/o_app_log_info`、`mc_url=https://report-miner.onethingpcs.com/report/flume`、`tunnel_url=http://127.0.0.1:12334`、段 `[recruitment] refresh=10m report=6h syn=2m reinstall=72h timeout=96h`、`[business] bsy_max_count=200`、`[interactive] to_module=/v1/devices/network/syncconf interval=120` |
 | 静态目录 | `/xyapp/system/miner.plugin-activation.ipk/html/`（index.html 8324 B）                                                                                                                                                                                                                                                                                                                                               |
 | 日志   | `logs/activation.log`（14 MB）、`logs/activation_api.log`（117713 B，记录每条 HTTP 请求）                                                                                                                                                                                                                                                                                                                                      |
-| 技术栈  | Umi + dva + Ant Design（React），入口 `umi.33336036.js`（963513 B）+ `umi.dbee9bc0.css`；业务页按需加载 `p__Success__Success.e421ee4c.async.js`（2189912 B）                                                                                                                                                                                                                                                                        |
+| 技术栈  | Umi + dva + Ant Design（React），入口 [`umi.33336036.js`](assets/umi.33336036.js)（963513 B）+ [`umi.dbee9bc0.css`](assets/umi.dbee9bc0.css)；业务页按需加载 [`p__Success__Success.e421ee4c.async.js`](assets/p__Success__Success.e421ee4c.async.js)（2189912 B）                                                                                                                                                                                                                                                                        |
 
-`activation_api.log` 格式：`[时间] [INFO] [logger_middleware.go:93] <客户端IP> - [时间] [纳秒ID] <METHOD> <PATH> [map[参数]] [代理IP] <状态码> <耗时> <UA>`。
+[`activation_api.log`](assets/activation_api.log) 格式：`[时间] [INFO] [logger_middleware.go:93] <客户端IP> - [时间] [纳秒ID] <METHOD> <PATH> [map[参数]] [代理IP] <状态码> <耗时> <UA>`。
 
 ---
 
@@ -19,7 +19,7 @@
 
 ### 2.1 路由/页面
 
-`umi.33336036.js` 是公共 bundle（含 67 个 `/v1.0/` API 定义、通用组件、错误码文案）；中文文案以 `\uXXXX` 转义存储（直接 grep 中文会 0 命中，需先解码，解码产物在 `assets/*.decoded`）。async chunk：
+[`umi.33336036.js`](assets/umi.33336036.js) 是公共 bundle（含 67 个 `/v1.0/` API 定义、通用组件、错误码文案）；中文文案以 `\uXXXX` 转义存储（直接 grep 中文会 0 命中，需先解码，解码产物在 `assets/*.decoded`）。async chunk：
 
 | chunk                             | 用途                                          |
 | --------------------------------- | ------------------------------------------- |
@@ -50,7 +50,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 ### 2.3 请求签名
 
-前端里有 `sign` 生成逻辑（`...; n.push("key=".concat(t)); var a=n.join("&"); return (0,l.default)({},e,{sign:(0,b.default)(a)})`），且 `activation_api.log` 里出现过 `GET / expire=... sign...` 形式的带签名入口 —— 云端/运维侧通过签名 URL 代理访问 8080 页面。
+前端里有 `sign` 生成逻辑（`...; n.push("key=".concat(t)); var a=n.join("&"); return (0,l.default)({},e,{sign:(0,b.default)(a)})`），且 [`activation_api.log`](assets/activation_api.log) 里出现过 `GET / expire=... sign...` 形式的带签名入口 —— 云端/运维侧通过签名 URL 代理访问 8080 页面。
 
 ---
 
@@ -88,7 +88,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 | `POST /v1.0/devices/multpppoe/get_network_conf` | 200，977 B  | `result.line_info[]`（两条，`nic=eth1/eth2`、`proto=dhcp`、空账号密码等）+ `network_type:dhcp`                                                                                                                                                                                                                                                                                                                     |
 | `GET /v1.0/devices/get_nic_info`                | 200，421 B  | `eth0/eth1/eth2` 的 `name/speed/mac/ip[]/status/link/default`                                                                                                                                                                                                                                                                                                                                          |
 
-前端把 `errcode` 映射成大量中文排查文案（在 `umi.33336036.js` 解码后可见）：拨号失败、获取 IP 失败、账号/密码错误、认证失败、网卡异常、`ping 公网失败，请确认该线路网络环境未禁用ping功能！`、线路自动修复中（15 分钟）、MAC 地址冲突/非单播、VLAN 与交换机配置、虚拟机需开启 MAC 地址欺骗等；并给出"确认以上都 OK 请稍等 15 分钟/1 小时再查看"的阶梯建议。`设置成功，请在【网络状态】中查看` 是 `setStaticConf`/`accountSubmit`/`setDhcpConf` 成功后的跳转提示。
+前端把 `errcode` 映射成大量中文排查文案（在 [`umi.33336036.js`](assets/umi.33336036.js) 解码后可见）：拨号失败、获取 IP 失败、账号/密码错误、认证失败、网卡异常、`ping 公网失败，请确认该线路网络环境未禁用ping功能！`、线路自动修复中（15 分钟）、MAC 地址冲突/非单播、VLAN 与交换机配置、虚拟机需开启 MAC 地址欺骗等；并给出"确认以上都 OK 请稍等 15 分钟/1 小时再查看"的阶梯建议。`设置成功，请在【网络状态】中查看` 是 `setStaticConf`/`accountSubmit`/`setDhcpConf` 成功后的跳转提示。
 
 ### 3.3 磁盘状态（在 `info` 设备信息标签内）
 
@@ -141,7 +141,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
         └─ netprobe/agent ───> tunnel/syspress 等 ──> 云端其它通道
 ```
 
-`activation_api.log` 里除本机 `192.168.64.1` 外，还有大量**外部/云端 IP** 直接访问 8080：
+[`activation_api.log`](assets/activation_api.log) 里除本机 `192.168.64.1` 外，还有大量**外部/云端 IP** 直接访问 8080：
 
 | IP                | 请求数 | 典型路径                                                                                                        |
 | ----------------- | --- | ----------------------------------------------------------------------------------------------------------- |
@@ -171,7 +171,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 | 设备检测 `ikuai`          | `netdetect/{diskCheck,ikuai,packetloss}/result`                                                                                               | `netdetect/{diskCheck,ikuai,packetloss}/apply`                                                                                                                                     |
 | 设备操作 `operation`      | `recruitment/maintenance/info`、`device_op/laptop_config`                                                                                      | `device_op/{reboot,shutdown,set_awake,set_screen_off}`、`recruitment/maintenance/{apply,cancel}`                                                                                    |
 
-67 个 API 见 `api清单.md`。
+67 个 API 见 [`api清单.md`](api%E6%B8%85%E5%8D%95.md)。
 
 ---
 
@@ -186,7 +186,7 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
      http://127.0.0.1:8080/v1.0/recruitment/get_applied_status
 ```
 
-本轮已对 20 个只读接口完成实测（18 GET + 2 POST），原始响应在 `api_samples/`（`api_responses.json` 汇总 + 每接口独立 `.txt`）。
+本轮已对 20 个只读接口完成实测（18 GET + 2 POST），原始响应在 [`api_samples/`](api_samples/)（[`api_responses.json`](api_samples/api_responses.json) 汇总 + 每接口独立 `.txt`）。
 
 ---
 
@@ -194,21 +194,21 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 
 | 文件                                                                                     | 内容                           |
 | -------------------------------------------------------------------------------------- | ---------------------------- |
-| `assets/index.html`                                                                    | 8080 入口页                     |
-| `assets/umi.33336036.js` / `.decoded`                                                  | 公共 bundle（67 个 API、错误码、通用文案） |
-| `assets/p__Success__Success.e421ee4c.async.js` / `.decoded`                            | 设备管理主页（9 标签、500 条中文文案、表格列定义） |
+| [`assets/index.html`](assets/index.html)                                                                    | 8080 入口页                     |
+| [`assets/umi.33336036.js`](assets/umi.33336036.js) / `.decoded`                                                  | 公共 bundle（67 个 API、错误码、通用文案） |
+| [`assets/p__Success__Success.e421ee4c.async.js`](assets/p__Success__Success.e421ee4c.async.js) / `.decoded`                            | 设备管理主页（9 标签、500 条中文文案、表格列定义） |
 | `assets/p__Activation.*`、`p__Login__Login.*`、`p__Migration.*`、`layouts__BlankLayout.*` | 其它页面 chunk                   |
-| `assets/vendors.deeb7290.async.js`、`*.css`                                             | 依赖与样式                        |
-| `assets/activation_api.log`                                                            | 8080 请求日志（外部 IP、路径、状态码、耗时）   |
-| `api_samples/api_responses.json` + `*.txt`                                             | 20 个只读接口的实测响应                |
-| `api清单.md`                                                                             | 67 个 API 分组与实测摘要             |
-| `screenshots/`                                                                         | 三个重点标签页的界面截图（见 §8）           |
+| [`assets/vendors.deeb7290.async.js`](assets/vendors.deeb7290.async.js)、`*.css`                                             | 依赖与样式                        |
+| [`assets/activation_api.log`](assets/activation_api.log)                                                            | 8080 请求日志（外部 IP、路径、状态码、耗时）   |
+| [`api_samples/api_responses.json`](api_samples/api_responses.json) + `*.txt`                                             | 20 个只读接口的实测响应                |
+| [`api清单.md`](api%E6%B8%85%E5%8D%95.md)                                                                             | 67 个 API 分组与实测摘要             |
+| [`screenshots/`](screenshots/)                                                                         | 三个重点标签页的界面截图（见 §8）           |
 
 ---
 
 ## 8. 标签页截图
 
-三张界面截图放在 `screenshots/`，左侧都能看到完整的 **9 个标签按钮**（定向招募 / 设备信息 / 外网设置 / 网络配置 / 网络状态 / 带宽配置 / 磁盘格式化 / 设备检测 / 设备操作），与 §2.2 从 `handleBtnClick(key)` 提取的 key 一一对应；红色 Hot 角标挂在「定向招募」上，与前端 `p__Success__Success` chunk 里的 hot 图标一致。
+三张界面截图放在 [`screenshots/`](screenshots/)，左侧都能看到完整的 **9 个标签按钮**（定向招募 / 设备信息 / 外网设置 / 网络配置 / 网络状态 / 带宽配置 / 磁盘格式化 / 设备检测 / 设备操作），与 §2.2 从 `handleBtnClick(key)` 提取的 key 一一对应；红色 Hot 角标挂在「定向招募」上，与前端 `p__Success__Success` chunk 里的 hot 图标一致。
 
 ### 8.1 设备信息（含磁盘状态）
 
@@ -241,4 +241,4 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 
 本仓库的分析文档、整理结论与采集样本采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）发布。
 
-> 注：`assets/` 下的前端 bundle、CSS、`activation_api.log` 与 `screenshots/` 界面截图为分析所引用的上游原始材料，版权归原权利人所有，仅作研究与说明用途，不因本仓库的 GPL 授权而改变其权属。
+> 注：[`assets/`](assets/) 下的前端 bundle、CSS、[`activation_api.log`](assets/activation_api.log) 与 [`screenshots/`](screenshots/) 界面截图为分析所引用的上游原始材料，版权归原权利人所有，仅作研究与说明用途，不因本仓库的 GPL 授权而改变其权属。
