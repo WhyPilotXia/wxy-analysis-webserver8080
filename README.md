@@ -1,20 +1,20 @@
 # 8080 设备管理服务器与各标签页逻辑分析
 
-> 时间：2026-12-28 00:17（+0800），设备 `192.168.64.134`
+> 时间：2026-12-28 00:17（+0800），设备 `192.168.64.134`  
 > 交付目录：`wxy-analyze/webserver8080/`（本文 + `api清单.md` + `assets/` 原始前端与日志 + `api_samples/` 实测响应）
 
 ---
 
 ## 1. 服务概况
 
-| 项 | 值 |
-| --- | --- |
-| 监听 | `[::]:8080`（fd 11）、`[::]:18080`（fd 12）、`127.0.0.1:5982`（fd 10），同一进程 `activation` pid 266362 |
-| 启动 | `/xyapp/system/miner.plugin-activation.ipk/bin/activation /xyapp/system/miner.plugin-activation.ipk/conf/activation.conf`，父为 `activation_monitor`(266252) |
-| 配置 | `activation.conf`：`listen_addr=0.0.0.0:8080`、`activated_report=1`、`data_report_url=http://isvip0xyajs.data.kuiniuca.com/o_app_log_info`、`mc_url=https://report-miner.onethingpcs.com/report/flume`、`tunnel_url=http://127.0.0.1:12334`、段 `[recruitment] refresh=10m report=6h syn=2m reinstall=72h timeout=96h`、`[business] bsy_max_count=200`、`[interactive] to_module=/v1/devices/network/syncconf interval=120` |
-| 静态目录 | `/xyapp/system/miner.plugin-activation.ipk/html/`（index.html 8324 B） |
-| 日志 | `logs/activation.log`（14 MB）、`logs/activation_api.log`（117713 B，记录每条 HTTP 请求） |
-| 技术栈 | Umi + dva + Ant Design（React），入口 `umi.33336036.js`（963513 B）+ `umi.dbee9bc0.css`；业务页按需加载 `p__Success__Success.e421ee4c.async.js`（2189912 B） |
+| 项    | 值                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| ---- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 监听   | `[::]:8080`（fd 11）、`[::]:18080`（fd 12）、`127.0.0.1:5982`（fd 10），同一进程 `activation` pid 266362                                                                                                                                                                                                                                                                                                                        |
+| 启动   | `/xyapp/system/miner.plugin-activation.ipk/bin/activation /xyapp/system/miner.plugin-activation.ipk/conf/activation.conf`，父为 `activation_monitor`(266252)                                                                                                                                                                                                                                                          |
+| 配置   | `activation.conf`：`listen_addr=0.0.0.0:8080`、`activated_report=1`、`data_report_url=http://isvip0xyajs.data.kuiniuca.com/o_app_log_info`、`mc_url=https://report-miner.onethingpcs.com/report/flume`、`tunnel_url=http://127.0.0.1:12334`、段 `[recruitment] refresh=10m report=6h syn=2m reinstall=72h timeout=96h`、`[business] bsy_max_count=200`、`[interactive] to_module=/v1/devices/network/syncconf interval=120` |
+| 静态目录 | `/xyapp/system/miner.plugin-activation.ipk/html/`（index.html 8324 B）                                                                                                                                                                                                                                                                                                                                               |
+| 日志   | `logs/activation.log`（14 MB）、`logs/activation_api.log`（117713 B，记录每条 HTTP 请求）                                                                                                                                                                                                                                                                                                                                      |
+| 技术栈  | Umi + dva + Ant Design（React），入口 `umi.33336036.js`（963513 B）+ `umi.dbee9bc0.css`；业务页按需加载 `p__Success__Success.e421ee4c.async.js`（2189912 B）                                                                                                                                                                                                                                                                        |
 
 `activation_api.log` 格式：`[时间] [INFO] [logger_middleware.go:93] <客户端IP> - [时间] [纳秒ID] <METHOD> <PATH> [map[参数]] [代理IP] <状态码> <耗时> <UA>`。
 
@@ -26,30 +26,30 @@
 
 `umi.33336036.js` 是公共 bundle（含 67 个 `/v1.0/` API 定义、通用组件、错误码文案）；中文文案以 `\uXXXX` 转义存储（直接 grep 中文会 0 命中，需先解码，解码产物在 `assets/*.decoded`）。async chunk：
 
-| chunk | 用途 |
-| --- | --- |
-| `p__Success__Success.*.async.js` | **激活成功后的设备管理主页**（9 个标签页 + 全部业务逻辑，500 条中文文案） |
-| `p__Activation.*.async.js` | 设备激活页（激活码、验证码、定向激活码提示） |
-| `p__Login__Login.*.async.js` | 登录页 |
-| `p__Migration.*.async.js` | 已有设备迁移 |
-| `layouts__BlankLayout.*.async.js` | 空布局 |
-| `vendors.*.async.js` | 第三方库 |
+| chunk                             | 用途                                          |
+| --------------------------------- | ------------------------------------------- |
+| `p__Success__Success.*.async.js`  | **激活成功后的设备管理主页**（9 个标签页 + 全部业务逻辑，500 条中文文案） |
+| `p__Activation.*.async.js`        | 设备激活页（激活码、验证码、定向激活码提示）                      |
+| `p__Login__Login.*.async.js`      | 登录页                                         |
+| `p__Migration.*.async.js`         | 已有设备迁移                                      |
+| `layouts__BlankLayout.*.async.js` | 空布局                                         |
+| `vendors.*.async.js`              | 第三方库                                        |
 
 ### 2.2 标签页切换
 
 主页不是 URL 路由，而是 **state 驱动的标签切换**：`handleBtnClick(key)` / `switchTag(key)` 设置 tag，渲染时用 `"<key>"===t ? btnActive : ...` 决定高亮并挂载对应组件。从 `handleBtnClick("...")` 与其后紧跟的中文 label 提取出完整 **9 个标签**：
 
-| key | 中文标签 | 主要数据/操作 |
-| --- | --- | --- |
-| `recruit` | 定向招募 | 业务目录、申请状态、AI 推荐、一键上机、验收/清退、报备下线 |
-| `info` | 设备信息 | 设备基础信息、CPU/内存/IO、**磁盘状态表格**、性能建议 |
-| `setting` | 外网设置 | 静态 IP / DHCP / 公网访问开关 |
-| `networkSetting` | 网络配置 | 多线路拨号配置（PPPoE/静态/DHCP、批量导入模板） |
-| `pppoeStatus` | 网络状态 | 多线路拨号状态、线路错误码与排查建议 |
-| `conf` | 带宽配置 | 带宽配置增删改、出口带宽 |
-| `format` | 磁盘格式化 | `/v1.0/disk/info` + `/v1.0/disk/formatting` |
-| `ikuai` | 设备检测 | 网络/丢包/磁盘检测（`netdetect/*`） |
-| `operation` | 设备操作 | 重启/关机/息屏/报备上下线/退出计划 |
+| key              | 中文标签  | 主要数据/操作                                     |
+| ---------------- | ----- | ------------------------------------------- |
+| `recruit`        | 定向招募  | 业务目录、申请状态、AI 推荐、一键上机、验收/清退、报备下线             |
+| `info`           | 设备信息  | 设备基础信息、CPU/内存/IO、**磁盘状态表格**、性能建议            |
+| `setting`        | 外网设置  | 静态 IP / DHCP / 公网访问开关                       |
+| `networkSetting` | 网络配置  | 多线路拨号配置（PPPoE/静态/DHCP、批量导入模板）               |
+| `pppoeStatus`    | 网络状态  | 多线路拨号状态、线路错误码与排查建议                          |
+| `conf`           | 带宽配置  | 带宽配置增删改、出口带宽                                |
+| `format`         | 磁盘格式化 | `/v1.0/disk/info` + `/v1.0/disk/formatting` |
+| `ikuai`          | 设备检测  | 网络/丢包/磁盘检测（`netdetect/*`）                   |
+| `operation`      | 设备操作  | 重启/关机/息屏/报备上下线/退出计划                         |
 
 dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 `activation/deviceStatus`、`activation/getMultPPPOEStatus`、`activation/getDiskInfo`、`activation/getDeviceInfo`。
 
@@ -75,23 +75,23 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 核心流程文案：一键报名（AI 检测后自动加入最佳推荐业务、3-5 天缓存部署期）、取消一键加入、一键切换、AI 推荐（"经检测您当前没有可报名业务…"、"检测结果基于…的设备状态"、"重新检测"）、风险提醒（不匹配仍继续报名的 3 条风险）、退出计划（退出原因：收益低/硬件故障/带宽异常/想更换业务/其它）、资源检测中（"可在定向招募业务处查看结果"）。
 
-| API | 实测 | 作用 |
-| --- | --- | --- |
-| `POST /v1.0/recruitment/get_applied_status` | 200，168 B | 当前申请状态：`result.bizInfoList=null`、`recommendInfo{is_auto:false,has_recommend:false,success_num:0,fail_num:0,ts:0}`、`ts` |
-| `GET /v1.0/recruitment/result_info` | 200，**87817 B** | 业务目录/招募结果（`{code,message,result{...}}`，与之前解析的 86 个可申请业务一致） |
-| `GET /v1.0/recruitment/maintenance/info` | 200，73 B | `is_maintain:false, is_perform:false`（报备下线状态） |
-| `GET /v1.0/daily/actual/info` | 200，仅 `timestamp`（耗时 3.0s） | 日实际信息（云端代理，本机几乎无内容） |
-| 其它（bundle 中定义） | — | `recruitment/{apply,cancel,switch,info,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}`，均为写操作，本轮未调用 |
+| API                                         | 实测                         | 作用                                                                                                                                                                                    |
+| ------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `POST /v1.0/recruitment/get_applied_status` | 200，168 B                  | 当前申请状态：`result.bizInfoList=null`、`recommendInfo{is_auto:false,has_recommend:false,success_num:0,fail_num:0,ts:0}`、`ts`                                                                |
+| `GET /v1.0/recruitment/result_info`         | 200，**87817 B**            | 业务目录/招募结果（`{code,message,result{...}}`，与之前解析的 86 个可申请业务一致）                                                                                                                            |
+| `GET /v1.0/recruitment/maintenance/info`    | 200，73 B                   | `is_maintain:false, is_perform:false`（报备下线状态）                                                                                                                                         |
+| `GET /v1.0/daily/actual/info`               | 200，仅 `timestamp`（耗时 3.0s） | 日实际信息（云端代理，本机几乎无内容）                                                                                                                                                                   |
+| 其它（bundle 中定义）                              | —                          | `recruitment/{apply,cancel,switch,info,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}`，均为写操作，本轮未调用 |
 
 `activation.conf` 的 `[recruitment] refresh=10m / report=6h / syn=2m / reinstall=72h / timeout=96h` 与日志中 `get_applied_status`、`result_info` 各 87 次（约 10 分钟一轮）吻合。
 
 ### 3.2 网络状态 `pppoeStatus`（用户重点）
 
-| API | 实测 | 内容 |
-| --- | --- | --- |
-| `GET /v1.0/devices/multpppoe/status` | 200，3216 B | 顶层 `platform:xykj, version:5.5.28, sn, forwarding:false, runmode:host, errcode:0, totalline:2, convergeline:2, connectedline:2, errmsg:ok, ipv6:off, recordtime, redialtime`；`multidial[]` 每条含 `tag/proto/nic/macaddr/ipaddr/netmask/gateway/ipaddr6/prefixlen6/gateway6/dns1/dns2/status/errcode/errmsg/upspeed/downspeed/sentbytes/recvbytes/logicnic/practicnic/lineid/magicid/mtu/modifiedtime` 等 |
-| `POST /v1.0/devices/multpppoe/get_network_conf` | 200，977 B | `result.line_info[]`（两条，`nic=eth1/eth2`、`proto=dhcp`、空账号密码等）+ `network_type:dhcp` |
-| `GET /v1.0/devices/get_nic_info` | 200，421 B | `eth0/eth1/eth2` 的 `name/speed/mac/ip[]/status/link/default` |
+| API                                             | 实测         | 内容                                                                                                                                                                                                                                                                                                                                                                                                    |
+| ----------------------------------------------- | ---------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `GET /v1.0/devices/multpppoe/status`            | 200，3216 B | 顶层 `platform:xykj, version:5.5.28, sn, forwarding:false, runmode:host, errcode:0, totalline:2, convergeline:2, connectedline:2, errmsg:ok, ipv6:off, recordtime, redialtime`；`multidial[]` 每条含 `tag/proto/nic/macaddr/ipaddr/netmask/gateway/ipaddr6/prefixlen6/gateway6/dns1/dns2/status/errcode/errmsg/upspeed/downspeed/sentbytes/recvbytes/logicnic/practicnic/lineid/magicid/mtu/modifiedtime` 等 |
+| `POST /v1.0/devices/multpppoe/get_network_conf` | 200，977 B  | `result.line_info[]`（两条，`nic=eth1/eth2`、`proto=dhcp`、空账号密码等）+ `network_type:dhcp`                                                                                                                                                                                                                                                                                                                     |
+| `GET /v1.0/devices/get_nic_info`                | 200，421 B  | `eth0/eth1/eth2` 的 `name/speed/mac/ip[]/status/link/default`                                                                                                                                                                                                                                                                                                                                          |
 
 前端把 `errcode` 映射成大量中文排查文案（在 `umi.33336036.js` 解码后可见）：拨号失败、获取 IP 失败、账号/密码错误、认证失败、网卡异常、`ping 公网失败，请确认该线路网络环境未禁用ping功能！`、线路自动修复中（15 分钟）、MAC 地址冲突/非单播、VLAN 与交换机配置、虚拟机需开启 MAC 地址欺骗等；并给出"确认以上都 OK 请稍等 15 分钟/1 小时再查看"的阶梯建议。`设置成功，请在【网络状态】中查看` 是 `setStaticConf`/`accountSubmit`/`setDhcpConf` 成功后的跳转提示。
 
@@ -121,12 +121,12 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 相关但**不同**的接口，别混淆：
 
-| API | 标签 | 作用 |
-| --- | --- | --- |
-| `GET /v1.0/disk/info` | 磁盘格式化 `format` | 返回 `{code,message,result:[{name,disk_type:"disk",size:"200G"/"300G",can_formatting:false,mount_path:""}]}`，**不含 iops/使用率/序列号** |
-| `GET /v1.0/netdetect/diskCheck/result` | 设备检测 `ikuai` | `{status:0,code:0,message:"success",timestamp:1798214700}`（测速时间） |
-| `POST /v1.0/netdetect/diskCheck/apply` | 设备检测 | 触发"检测更新"（前端：检测 10~15 分钟、结束后到设备信息处查看磁盘数据；定向业务运行中禁止检测） |
-| `POST /v1.0/disk/formatting` | 磁盘格式化 | 格式化（写操作，未调用） |
+| API                                    | 标签             | 作用                                                                                                                             |
+| -------------------------------------- | -------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| `GET /v1.0/disk/info`                  | 磁盘格式化 `format` | 返回 `{code,message,result:[{name,disk_type:"disk",size:"200G"/"300G",can_formatting:false,mount_path:""}]}`，**不含 iops/使用率/序列号** |
+| `GET /v1.0/netdetect/diskCheck/result` | 设备检测 `ikuai`   | `{status:0,code:0,message:"success",timestamp:1798214700}`（测速时间）                                                               |
+| `POST /v1.0/netdetect/diskCheck/apply` | 设备检测           | 触发"检测更新"（前端：检测 10~15 分钟、结束后到设备信息处查看磁盘数据；定向业务运行中禁止检测）                                                                           |
+| `POST /v1.0/disk/formatting`           | 磁盘格式化          | 格式化（写操作，未调用）                                                                                                                   |
 
 ---
 
@@ -148,32 +148,33 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 `activation_api.log` 里除本机 `192.168.64.1` 外，还有大量**外部/云端 IP** 直接访问 8080：
 
-| IP | 请求数 | 典型路径 |
-| --- | --- | --- |
-| `123.183.235.187` | 63 | `GET / expire=… sign…`、`/v1.0/recruitment/get_applied_status`、`/v1.0/daily/actual/info`、`/v1.0/data_report` |
-| `111.63.212.39` | 53 | `/v1.0/devices/is_activate`、`/v1.0/recruitment/result_info`、`/v1.0/recruitment/get_applied_status` |
-| `116.132.218.156` | 49 | 静态资源 + 页面 |
-| `10.140.0.153` | 22 | `/v1.0/devices/get_info`、`/v1.0/devices/status`、`/v1.0/om/qrcode` |
-| `10.140.4.216` | 13 | `/v1.0/recruitment/result_info`、`/v1.0/recruitment/get_applied_status`、`/v1.0/recruitment/maintenance/info` |
-| `127.0.0.1` | 19 | 本机 curl 探测 |
+| IP                | 请求数 | 典型路径                                                                                                        |
+| ----------------- | --- | ----------------------------------------------------------------------------------------------------------- |
+| `123.183.235.187` | 63  | `GET / expire=… sign…`、`/v1.0/recruitment/get_applied_status`、`/v1.0/daily/actual/info`、`/v1.0/data_report` |
+| `111.63.212.39`   | 53  | `/v1.0/devices/is_activate`、`/v1.0/recruitment/result_info`、`/v1.0/recruitment/get_applied_status`          |
+| `116.132.218.156` | 49  | 静态资源 + 页面                                                                                                   |
+| `10.140.0.153`    | 22  | `/v1.0/devices/get_info`、`/v1.0/devices/status`、`/v1.0/om/qrcode`                                           |
+| `10.140.4.216`    | 13  | `/v1.0/recruitment/result_info`、`/v1.0/recruitment/get_applied_status`、`/v1.0/recruitment/maintenance/info` |
+| `127.0.0.1`       | 19  | 本机 curl 探测                                                                                                  |
 
-即**云端/运维侧通过带签名的代理入口主动调用 8080 的 `/v1.0/*` 接口取数**（`10.140.0.153` 明确拉过 `/v1.0/devices/status`）。这为之前"云端今日磁盘状态/网络状态/在线情况面板"提供了更直接的解释：云端可以绕过我们枚举的那些上报通道，直接从 8080 API 拉取聚合结果；`activation.conf` 的 `data_report_url`、`mc_url`、`[interactive] to_module=/v1/devices/network/syncconf` 也构成多条独立通路。
+即**云端/运维侧通过带签名的代理入口主动调用 8080 的 `/v1.0/*` 接口取数**（`10.140.0.153` 明确拉过 `/v1.0/devices/status`）。这为之前"云端今日磁盘状态/网络状态/在线情况面板"提供了更直接的解释：云端可以直接从 8080 API 拉取聚合结果；`activation.conf` 的 `data_report_url`、`mc_url`、`[interactive] to_module=/v1/devices/network/syncconf` 也构成多条独立通路。
 
 ---
 
+
 ## 5. 标签页 → API 总表
 
-| 标签 | 读接口 | 写接口（bundle 中） |
-| --- | --- | --- |
-| 定向招募 `recruit` | `recruitment/get_applied_status`、`recruitment/result_info`、`recruitment/maintenance/info`、`daily/actual/info`、`devices/get_info` | `recruitment/{apply,cancel,switch,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}`、`data_report` |
-| 设备信息 `info` | `devices/get_info`、`devices/status`、`devices/get_ip_info`、`devices/get_bandwidth`、`devices/export_bandwidth/get`、`netdetect/diskCheck/result` | `netdetect/diskCheck/apply`、`devices/set_allow_pubip_access` |
-| 外网设置 `setting` | `devices/get_ip_info`、`devices/get_allow_pubip_access` | `devices/set_static_ip`、`devices/dhcp`、`devices/set_allow_pubip_access` |
-| 网络配置 `networkSetting` | `devices/get_nic_info`、`devices/multpppoe/get_network_conf` | `devices/multpppoe/setconf`、`start/stop/line_restart`、`set_static_ip` |
-| 网络状态 `pppoeStatus` | `devices/multpppoe/status`、`devices/get_nic_info` | `pppoe/start`、`pppoe/stop` |
-| 带宽配置 `conf` | `devices/bandwidth_conf`、`devices/get_bandwidth`、`devices/export_bandwidth/get` | `devices/bandwidth_conf`、`devices/del_bandwidth_conf`、`devices/export_bandwidth/set` |
-| 磁盘格式化 `format` | `disk/info` | `disk/formatting` |
-| 设备检测 `ikuai` | `netdetect/{diskCheck,ikuai,packetloss}/result` | `netdetect/{diskCheck,ikuai,packetloss}/apply` |
-| 设备操作 `operation` | `recruitment/maintenance/info`、`device_op/laptop_config` | `device_op/{reboot,shutdown,set_awake,set_screen_off}`、`recruitment/maintenance/{apply,cancel}` |
+| 标签                    | 读接口                                                                                                                                           | 写接口（bundle 中）                                                                                                                                                                      |
+| --------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 定向招募 `recruit`        | `recruitment/get_applied_status`、`recruitment/result_info`、`recruitment/maintenance/info`、`daily/actual/info`、`devices/get_info`              | `recruitment/{apply,cancel,switch,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}`、`data_report` |
+| 设备信息 `info`           | `devices/get_info`、`devices/status`、`devices/get_ip_info`、`devices/get_bandwidth`、`devices/export_bandwidth/get`、`netdetect/diskCheck/result` | `netdetect/diskCheck/apply`、`devices/set_allow_pubip_access`                                                                                                                       |
+| 外网设置 `setting`        | `devices/get_ip_info`、`devices/get_allow_pubip_access`                                                                                        | `devices/set_static_ip`、`devices/dhcp`、`devices/set_allow_pubip_access`                                                                                                            |
+| 网络配置 `networkSetting` | `devices/get_nic_info`、`devices/multpppoe/get_network_conf`                                                                                   | `devices/multpppoe/setconf`、`start/stop/line_restart`、`set_static_ip`                                                                                                              |
+| 网络状态 `pppoeStatus`    | `devices/multpppoe/status`、`devices/get_nic_info`                                                                                             | `pppoe/start`、`pppoe/stop`                                                                                                                                                         |
+| 带宽配置 `conf`           | `devices/bandwidth_conf`、`devices/get_bandwidth`、`devices/export_bandwidth/get`                                                               | `devices/bandwidth_conf`、`devices/del_bandwidth_conf`、`devices/export_bandwidth/set`                                                                                               |
+| 磁盘格式化 `format`        | `disk/info`                                                                                                                                   | `disk/formatting`                                                                                                                                                                  |
+| 设备检测 `ikuai`          | `netdetect/{diskCheck,ikuai,packetloss}/result`                                                                                               | `netdetect/{diskCheck,ikuai,packetloss}/apply`                                                                                                                                     |
+| 设备操作 `operation`      | `recruitment/maintenance/info`、`device_op/laptop_config`                                                                                      | `device_op/{reboot,shutdown,set_awake,set_screen_off}`、`recruitment/maintenance/{apply,cancel}`                                                                                    |
 
 67 个 API 的完整分组见 `api清单.md`。
 
@@ -196,17 +197,17 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 
 ## 7. 证据索引
 
-| 文件 | 内容 |
-| --- | --- |
-| `assets/index.html` | 8080 入口页 |
-| `assets/umi.33336036.js` / `.decoded` | 公共 bundle（67 个 API、错误码、通用文案） |
-| `assets/p__Success__Success.e421ee4c.async.js` / `.decoded` | 设备管理主页（9 标签、500 条中文文案、表格列定义） |
-| `assets/p__Activation.*`、`p__Login__Login.*`、`p__Migration.*`、`layouts__BlankLayout.*` | 其它页面 chunk |
-| `assets/vendors.deeb7290.async.js`、`*.css` | 依赖与样式 |
-| `assets/activation_api.log` | 8080 请求日志（外部 IP、路径、状态码、耗时） |
-| `api_samples/api_responses.json` + `*.txt` | 20 个只读接口的实测响应 |
-| `api清单.md` | 67 个 API 分组与实测摘要 |
-| `screenshots/` | 三个重点标签页的界面截图（见 §8） |
+| 文件                                                                                     | 内容                           |
+| -------------------------------------------------------------------------------------- | ---------------------------- |
+| `assets/index.html`                                                                    | 8080 入口页                     |
+| `assets/umi.33336036.js` / `.decoded`                                                  | 公共 bundle（67 个 API、错误码、通用文案） |
+| `assets/p__Success__Success.e421ee4c.async.js` / `.decoded`                            | 设备管理主页（9 标签、500 条中文文案、表格列定义） |
+| `assets/p__Activation.*`、`p__Login__Login.*`、`p__Migration.*`、`layouts__BlankLayout.*` | 其它页面 chunk                   |
+| `assets/vendors.deeb7290.async.js`、`*.css`                                             | 依赖与样式                        |
+| `assets/activation_api.log`                                                            | 8080 请求日志（外部 IP、路径、状态码、耗时）   |
+| `api_samples/api_responses.json` + `*.txt`                                             | 20 个只读接口的实测响应                |
+| `api清单.md`                                                                             | 67 个 API 分组与实测摘要             |
+| `screenshots/`                                                                         | 三个重点标签页的界面截图（见 §8）           |
 
 ---
 
@@ -222,7 +223,7 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 - CPU：`类型 / load1 / load5 / load15 / 使用率(%) / iowait(%)`，两行分别是「当前值」与「晚高峰」；晚高峰 `iowait=24.52` 被标红，对应前端 `iowait>=20` 的"磁盘负载过高"建议。
 - 内存：总内存 11.2GB，`剩余内存 / 使用率(%)` 当前值与晚高峰对比。
 - 磁盘：测速时间 `2026-12-26 00:05:00`（即 `disk.timestamp=1798214700` / `netdetect/diskCheck/result` 的时间），列为 `名称 / 类型 / 4k读/写iops / 总空间(G) / 已使用(G) / 使用率(%) / 状态 / 等级`：`/dev/sdb` **ssd** `6431/1620` `300/255/85.0` 正常·较差；`/dev/sda` hdd `0/0` `200/4/2.0` 正常·极差。这里的 `/dev/sdb` 已显示为 **ssd**，与 §3.3 实测的 `raw_type:ssd` 一致（hdd→ssd 改动已生效）；"较差"等级也和 `result_info` 里"随机读 iops 不满足要求，当前最低 6431，要求不低于 20000"的检测结论吻合。
-- 名称列的 `?` tooltip 即前端 `磁盘序列号：t.sn`（`sn` 字段已脱敏）。
+- 名称列的 `?` tooltip 即前端 `磁盘序列号：t.sn`。
 
 ### 8.2 网络状态
 
@@ -230,7 +231,6 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 
 - 对应 `GET /v1.0/devices/multpppoe/status`（§3.2）：顶部「多拨设置教程」「账号数2个，拨号成功2条」即 `totalline=2 / convergeline=2 / connectedline=2`，刷新按钮带时间戳。
 - 表格列 `IPv4 / 状态 / IPv6 / 下行速率 / 上行速率` 对应 `multidial[]` 的 `ipaddr / status("connected"→已连接) / ipaddr6 / downspeed / upspeed`；两条线路与实测 `line0/line1` 一致。
-- **截图里 IPv4 与 IPv6 列已由提供方打码**，符合本文脱敏约定（内网 .64.x 与访问者 IP 之外的本机公网地址不出现明文）。
 
 ### 8.3 定向招募
 
@@ -240,12 +240,10 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 - 列表列 `业务名 / 配置要求 / 招募区域 / 匹配情况`，当前「暂无数据」，底部「立即加入」按钮 —— 与实测 `recruitment/get_applied_status` 的 `bizInfoList=null`、`recommendInfo.has_recommend=false` 一致。
 - 左侧 9 个标签与 Hot 角标再次完整可见。
 
-> 脱敏说明：三张截图均不含 SN 与本机公网 IP 明文；网络状态页的 IPv4/IPv6 已打码。与全文一致，访问者 IP、内网 `192.168.64.x` 等保持原样。
-
 ---
 
 ## 9. License
 
-本仓库的分析文档、整理结论与采集样本采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）发布，完整条款见 `LICENSE`（FSF 官方原文）。
+本仓库的分析文档、整理结论与采集样本采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）发布。
 
 > 注：`assets/` 下的前端 bundle、CSS、`activation_api.log` 与 `screenshots/` 界面截图为分析所引用的上游原始材料，版权归原权利人所有，仅作研究与说明用途，不因本仓库的 GPL 授权而改变其权属。
