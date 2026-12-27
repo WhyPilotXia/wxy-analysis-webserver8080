@@ -1,10 +1,5 @@
 # 8080 设备管理服务器与各标签页逻辑分析
 
-> 时间：2026-12-28 00:17（+0800），设备 `192.168.64.134`  
-> 交付目录：`wxy-analyze/webserver8080/`（本文 + `api清单.md` + `assets/` 原始前端与日志 + `api_samples/` 实测响应）
-
----
-
 ## 1. 服务概况
 
 | 项    | 值                                                                                                                                                                                                                                                                                                                                                                                                                  |
@@ -37,7 +32,7 @@
 
 ### 2.2 标签页切换
 
-主页不是 URL 路由，而是 **state 驱动的标签切换**：`handleBtnClick(key)` / `switchTag(key)` 设置 tag，渲染时用 `"<key>"===t ? btnActive : ...` 决定高亮并挂载对应组件。从 `handleBtnClick("...")` 与其后紧跟的中文 label 提取出完整 **9 个标签**：
+主页是 **state 驱动的标签切换**：`handleBtnClick(key)` / `switchTag(key)` 设置 tag，渲染时用 `"<key>"===t ? btnActive : ...` 决定高亮并挂载对应组件。从 `handleBtnClick("...")` 与其后紧跟的中文 label 提取出完整 **9 个标签**：
 
 | key              | 中文标签  | 主要数据/操作                                     |
 | ---------------- | ----- | ------------------------------------------- |
@@ -59,9 +54,9 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 ---
 
-## 3. 九个标签页的数据源映射（实测）
+## 3. 九个标签页的数据源映射
 
-### 3.1 定向招募 `recruit`（用户重点）
+### 3.1 定向招募 `recruit`
 
 前端状态枚举（从 `W.PendingApply / Checking / NotPass / ForceQuit / TestPass / WaitForQuit / RestAutoAudit / IsMaintenance / CanApply / NotMatch / BestMatch / Applied` 等提取）与中文文案对应：
 
@@ -75,13 +70,13 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 核心流程文案：一键报名（AI 检测后自动加入最佳推荐业务、3-5 天缓存部署期）、取消一键加入、一键切换、AI 推荐（"经检测您当前没有可报名业务…"、"检测结果基于…的设备状态"、"重新检测"）、风险提醒（不匹配仍继续报名的 3 条风险）、退出计划（退出原因：收益低/硬件故障/带宽异常/想更换业务/其它）、资源检测中（"可在定向招募业务处查看结果"）。
 
-| API                                         | 实测                         | 作用                                                                                                                                                                                    |
-| ------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `POST /v1.0/recruitment/get_applied_status` | 200，168 B                  | 当前申请状态：`result.bizInfoList=null`、`recommendInfo{is_auto:false,has_recommend:false,success_num:0,fail_num:0,ts:0}`、`ts`                                                                |
-| `GET /v1.0/recruitment/result_info`         | 200，**87817 B**            | 业务目录/招募结果（`{code,message,result{...}}`，与之前解析的 86 个可申请业务一致）                                                                                                                            |
-| `GET /v1.0/recruitment/maintenance/info`    | 200，73 B                   | `is_maintain:false, is_perform:false`（报备下线状态）                                                                                                                                         |
-| `GET /v1.0/daily/actual/info`               | 200，仅 `timestamp`（耗时 3.0s） | 日实际信息（云端代理，本机几乎无内容）                                                                                                                                                                   |
-| 其它（bundle 中定义）                              | —                          | `recruitment/{apply,cancel,switch,info,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}`，均为写操作，本轮未调用 |
+| API                                         | 实测                         | 作用                                                                                                                                                                        |
+| ------------------------------------------- | -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `POST /v1.0/recruitment/get_applied_status` | 200，168 B                  | 当前申请状态：`result.bizInfoList=null`、`recommendInfo{is_auto:false,has_recommend:false,success_num:0,fail_num:0,ts:0}`、`ts`                                                    |
+| `GET /v1.0/recruitment/result_info`         | 200，**87817 B**            | 业务目录/招募结果（`{code,message,result{...}}`，与之前解析的 86 个可申请业务一致）                                                                                                                |
+| `GET /v1.0/recruitment/maintenance/info`    | 200，73 B                   | `is_maintain:false, is_perform:false`（报备下线状态）                                                                                                                             |
+| `GET /v1.0/daily/actual/info`               | 200，仅 `timestamp`（耗时 3.0s） | 日实际信息（云端代理，本机几乎无内容）                                                                                                                                                       |
+| 其它（bundle 中定义）                              | —                          | `recruitment/{apply,cancel,switch,info,result,reaudit,recommend_auto,recommend_auto_cancel,recommend_me,recommend_quit,close_alert,maintenance/apply,maintenance/cancel}` |
 
 `activation.conf` 的 `[recruitment] refresh=10m / report=6h / syn=2m / reinstall=72h / timeout=96h` 与日志中 `get_applied_status`、`result_info` 各 87 次（约 10 分钟一轮）吻合。
 
@@ -95,7 +90,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 前端把 `errcode` 映射成大量中文排查文案（在 `umi.33336036.js` 解码后可见）：拨号失败、获取 IP 失败、账号/密码错误、认证失败、网卡异常、`ping 公网失败，请确认该线路网络环境未禁用ping功能！`、线路自动修复中（15 分钟）、MAC 地址冲突/非单播、VLAN 与交换机配置、虚拟机需开启 MAC 地址欺骗等；并给出"确认以上都 OK 请稍等 15 分钟/1 小时再查看"的阶梯建议。`设置成功，请在【网络状态】中查看` 是 `setStaticConf`/`accountSubmit`/`setDhcpConf` 成功后的跳转提示。
 
-### 3.3 磁盘状态（在 `info` 设备信息标签内，用户重点）
+### 3.3 磁盘状态（在 `info` 设备信息标签内）
 
 **用户给的那组数据（测速时间 00:05:00、/dev/sdb hdd 6431/1620、300G/243G/81.0%、正常、序列号 `<16位SN>sdb`…）在前端对应 `T=[{title:E("名称"),dataIndex:"name",render: 磁盘序列号：t.sn}, … {title:E("状态"),dataIndex:"disk_status", 0→"正常" 否则"异常"}]` 这张表格，其数据来自 `GET /v1.0/devices/status` 的 `result.disk.disk_info[]`（`activation/deviceStatus`）。**
 
@@ -117,7 +112,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 
 前端列映射：`名称(name)` + `磁盘序列号(sn)` tooltip、`类型(type/raw_type)`、`4k读/写iops(rand_read_iops/rand_write_iops)`、`总空间(total)`、`已使用(used)`、`使用率(used/total)`、`状态(disk_status 0→正常)`、`等级`、性能建议（`iowait>=20%` → "磁盘负载过高，建议更换性能更好的硬盘，且机械盘不要和固态盘混用"）。
 
-**注意当前实测 `raw_type` 已是 `ssd`**（用户 00:05 看到的是 `hdd`）：`/etc/xyapp/disk_info.json` 现为 `type:ssd, raw_type:ssd`，`allDiskInfos.json` 中 sdb 的 `raw_type:ssd`（`disk_type` 仍 `hdd`），`node.json` 的 `disks[0].raw_type` 也已 ssd —— 说明此前 `test_disk_push.py` 的 hdd→ssd 改动已生效并被 8080 接口读出。
+**当前实测 `raw_type` 已是 `ssd`**（用户 00:05 看到的是 `hdd`）：`/etc/xyapp/disk_info.json` 现为 `type:ssd, raw_type:ssd`，`allDiskInfos.json` 中 sdb 的 `raw_type:ssd`（`disk_type` 仍 `hdd`），`node.json` 的 `disks[0].raw_type` 也已 ssd —— 说明此前 `test_disk_push.py` 的 hdd→ssd 改动已生效并被 8080 接口读出。
 
 相关但**不同**的接口，别混淆：
 
@@ -126,7 +121,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 | `GET /v1.0/disk/info`                  | 磁盘格式化 `format` | 返回 `{code,message,result:[{name,disk_type:"disk",size:"200G"/"300G",can_formatting:false,mount_path:""}]}`，**不含 iops/使用率/序列号** |
 | `GET /v1.0/netdetect/diskCheck/result` | 设备检测 `ikuai`   | `{status:0,code:0,message:"success",timestamp:1798214700}`（测速时间）                                                               |
 | `POST /v1.0/netdetect/diskCheck/apply` | 设备检测           | 触发"检测更新"（前端：检测 10~15 分钟、结束后到设备信息处查看磁盘数据；定向业务运行中禁止检测）                                                                           |
-| `POST /v1.0/disk/formatting`           | 磁盘格式化          | 格式化（写操作，未调用）                                                                                                                   |
+| `POST /v1.0/disk/formatting`           | 磁盘格式化          | 格式化                                                                                                                            |
 
 ---
 
@@ -176,7 +171,7 @@ dva model 的 effects（`type:"activation/xxx"`）与 API 一一对应，例如 
 | 设备检测 `ikuai`          | `netdetect/{diskCheck,ikuai,packetloss}/result`                                                                                               | `netdetect/{diskCheck,ikuai,packetloss}/apply`                                                                                                                                     |
 | 设备操作 `operation`      | `recruitment/maintenance/info`、`device_op/laptop_config`                                                                                      | `device_op/{reboot,shutdown,set_awake,set_screen_off}`、`recruitment/maintenance/{apply,cancel}`                                                                                    |
 
-67 个 API 的完整分组见 `api清单.md`。
+67 个 API 见 `api清单.md`。
 
 ---
 
@@ -191,7 +186,7 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
      http://127.0.0.1:8080/v1.0/recruitment/get_applied_status
 ```
 
-本轮已对 20 个只读接口完成实测（18 GET + 2 POST），原始响应在 `api_samples/`（`api_responses.json` 汇总 + 每接口独立 `.txt`）。**未调用任何写接口**（apply/cancel/set/format/reboot 等）。
+本轮已对 20 个只读接口完成实测（18 GET + 2 POST），原始响应在 `api_samples/`（`api_responses.json` 汇总 + 每接口独立 `.txt`）。
 
 ---
 
@@ -222,7 +217,7 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 - 右侧自上而下是「CPU / 内存 / 磁盘」三块，对应 `GET /v1.0/devices/status` 的 `cpu[]`、`mem[]`、`disk.disk_info[]`（§3.3）。
 - CPU：`类型 / load1 / load5 / load15 / 使用率(%) / iowait(%)`，两行分别是「当前值」与「晚高峰」；晚高峰 `iowait=24.52` 被标红，对应前端 `iowait>=20` 的"磁盘负载过高"建议。
 - 内存：总内存 11.2GB，`剩余内存 / 使用率(%)` 当前值与晚高峰对比。
-- 磁盘：测速时间 `2026-12-26 00:05:00`（即 `disk.timestamp=1798214700` / `netdetect/diskCheck/result` 的时间），列为 `名称 / 类型 / 4k读/写iops / 总空间(G) / 已使用(G) / 使用率(%) / 状态 / 等级`：`/dev/sdb` **ssd** `6431/1620` `300/255/85.0` 正常·较差；`/dev/sda` hdd `0/0` `200/4/2.0` 正常·极差。这里的 `/dev/sdb` 已显示为 **ssd**，与 §3.3 实测的 `raw_type:ssd` 一致（hdd→ssd 改动已生效）；"较差"等级也和 `result_info` 里"随机读 iops 不满足要求，当前最低 6431，要求不低于 20000"的检测结论吻合。
+- 磁盘：测速时间 `2026-12-26 00:05:00`（即 `disk.timestamp=1798214700` / `netdetect/diskCheck/result` 的时间），列为 `名称 / 类型 / 4k读/写iops / 总空间(G) / 已使用(G) / 使用率(%) / 状态 / 等级`：`/dev/sdb` **ssd** `6431/1620` `300/255/85.0` 正常·较差；`/dev/sda` hdd `0/0` `200/4/2.0` 正常·极差。这里的 `/dev/sdb` 已显示为 **ssd**，与 §3.3 实测的 `raw_type:ssd` 一致；"较差"等级也和 `result_info` 里"随机读 iops 不满足要求，当前最低 6431，要求不低于 20000"的检测结论吻合。
 - 名称列的 `?` tooltip 即前端 `磁盘序列号：t.sn`。
 
 ### 8.2 网络状态
