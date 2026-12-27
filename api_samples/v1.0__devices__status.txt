@@ -1,0 +1,19 @@
+HTTP/1.1 200 OK
+
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+
+Content-Type: application/json; charset=utf-8
+
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+
+Last-Modified: Sun, 27 Dec 2026 16:20:34 GMT
+
+X-Trace-Id: 1798388434977252651
+
+Date: Sun, 27 Dec 2026 16:20:37 GMT
+
+Content-Length: 1626
+
+
+
+{"nowtime":1798388437,"cpu":[{"modelname":"Intel(R) Xeon(R) CPU D-1581 @ 1.80GHz","mhz":"1799.243","cores":12,"load1":"5.20","load5":"5.10","load15":"4.90","usage":"27.95","iowait":"5.17"},{"modelname":"Intel(R) Xeon(R) CPU D-1581 @ 1.80GHz","mhz":"1799.243","cores":12,"load1":"13.89","load5":"11.46","load15":"10.68","usage":"48.70","iowait":"24.52"}],"mem":[{"total":11976310784,"free":2399801344,"available":3177455616},{"total":11976310784,"free":1796472832,"available":2809757696}],"disk":{"disk_info":[{"name":"/dev/sda","type":"hdd","raw_type":"","rand_read_iops":0,"rand_write_iops":0,"system_disk":true,"disk_status":0,"rand_read_bw":0,"rand_write_bw":0,"total":214748364800,"used":4323465216,"sn":"<16位SN>sda","err_msg":""},{"name":"/dev/sdb","type":"ssd","raw_type":"ssd","rand_read_iops":6431,"rand_write_iops":1620,"system_disk":false,"disk_status":0,"rand_read_bw":25,"rand_write_bw":6,"total":322118352896,"used":273810456576,"sn":"<16位SN>sdb","err_msg":""}],"timestamp":1798214700},"io":[{"sda":{"device":"sda","rkbs":"25.33","wkbs":"96.00","r_await":"29.00","w_await":"1.00","svctm":"3.28","util":"5.03","sn":"<16位SN>sda"},"sdb":{"device":"sdb","rkbs":"20217.33","wkbs":"777.33","r_await":"13.63","w_await":"1.27","svctm":"4.47","util":"60.20","sn":"<16位SN>sdb"}},{"sda":{"device":"sda","rkbs":"0.00","wkbs":"57.00","r_await":"0.00","w_await":"3.25","svctm":"3.65","util":"2.43","sn":"<16位SN>sda"},"sdb":{"device":"sdb","rkbs":"20221.33","wkbs":"46.67","r_await":"27.93","w_await":"0.87","svctm":"3.75","util":"60.27","sn":"<16位SN>sdb"}}],"network":null}

@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json; charset=utf-8
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Last-Modified: Sun, 27 Dec 2026 16:20:43 GMT
+X-Trace-Id: 1798388443278404977
+Date: Sun, 27 Dec 2026 16:20:43 GMT
+Content-Length: 186
+
+{"sMsg":"ok","iRet":0,"data":{"url":"https:\/\/images1-mall.onethingpcs.com\/wxcloud\/product\/20250224\/20250224192615_67bc5757aaaf4.png","content":"企业微信群","status":1,"id":4}}

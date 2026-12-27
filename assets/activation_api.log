@@ -1,0 +1,730 @@
+[2026-12-26 00:03:39.897] [INFO] [logger_middleware.go:93]  - [2026-12-26 00:03:39] [1798214619880982356]  POST /v1.0/devices/migrate_device map[active_code:xrxK4cTKdfZvdPGHfXZhVJ nonastr:WBKEHTKFPBDMOWOJBSESRYSOIMUAWESH rkey:38263276373872065be9643f1363bf63 sn:<16位SN>]   200 16.120805ms curl/7.29.0 
+
+[2026-12-26 00:05:49.695] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:49] [1798214749330194582]  GET /    404 365.504713ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.132] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:49] [1798214749818657423]  GET /umi.dbee9bc0.css    404 313.277648ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.294] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:49] [1798214749818868943]  GET /umi.33336036.js    404 475.619316ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.538] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750458873483]  GET /layouts__BlankLayout.554f57c5.chunk.css    404 79.432821ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.552] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750458170334]  GET /layouts__BlankLayout.f7318bd4.async.js    404 94.027951ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.620] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750456372468]  GET /vendors.7d4edd8b.chunk.css    404 163.646436ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.678] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750457761284]  GET /vendors.deeb7290.async.js    404 220.636429ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.708] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750702786419]  GET /p__Activation.a5caccce.async.js    404 6.041153ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:50.903] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:50] [1798214750717629293]  GET /v1.0/om/qrcode    200 186.281269ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.007] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751007763139]  GET /v1.0/devices/is_activate    200 326.853µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.015] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751005434999]  POST /v1.0/captcha/acquire map[nonastr:wTJn6GiBcMYDzXS2 sign:4f1da91efb4b3459a96dbd16ed6a229d timestamp:1.798214752e+09]   200 10.534199ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.073] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751072278229]  GET /favicon.png    404 1.393204ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.085] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751085826731]  GET /favicon.png    404 361.409µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.463] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751071073322]  GET /p__Success__Success.18a62625.chunk.css    404 391.203636ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:51.612] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751072877989]  GET /p__Success__Success.e421ee4c.async.js    404 539.496911ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.032] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751871977248]  POST /v1.0/recruitment/get_applied_status    200 161.213661ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.072] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752066885337]  GET /p__Login__models__login.js.ce323d87.async.js    404 6.006831ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.087] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751872834035]  GET /v1.0/recruitment/result_info    200 214.274679ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.105] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751872403207]  POST /v1.0/login/validate_token    200 232.126951ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.169] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752081653494]  GET /p__Login__Login.ef239105.chunk.css    404 88.118101ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.170] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751870001725]  GET /static/hot.f34f044a.png    404 299.797932ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.183] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752084553767]  GET /p__Login__Login.f8717615.async.js    404 99.310523ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.201] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752201249076]  GET /v1.0/devices/is_activate    200 226.7µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.204] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752200109399]  POST /v1.0/captcha/acquire map[nonastr:sF2rdih86pD2T3N2 sign:6fbc41887bd2c31dfc9c983e93e5296b timestamp:1.798214753e+09]   200 3.907708ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.217] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:52] [1798214752216951071]  GET /v1.0/login_info    200 443.739µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:52.329] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:51] [1798214751875680867]  GET /v1.0/daily/actual/info    200 454.090586ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:05:58.632] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:05:58] [1798214758632957248]  POST /v1.0/captcha/verify map[captcha:Dagj cid:db4ae02c-0568-4dfe-a5f5-3301eb02954d nonastr:Jb6rA6ejCWmAP2ri sign:79f6fe678ca3d4d469e36a2f5d96c437 timestamp:1.79821476e+09]   200 385.627µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:00.642] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:00] [1798214760064680770]  POST /v1.0/login map[nonastr:mx8adip7tCsSHZj7 sign:7b9332bbb72cb00ebf86e9b247076f69 timestamp:1.798214761e+09 token:4af0b7f1-cd75-425f-98ba-b42832759612]   200 578.110925ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:20.330] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780053198639]  POST /v1.0/login_validate map[nonastr:XPJdPaQj2DifErkp phone:137****3769 sign:c5d00b0a4f6fd4f56c27d63740811242 timestamp:1.798214781e+09 verify_code:139088]   200 277.342371ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:20.419] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780419767380]  POST /v1.0/login/validate_token    200 248.449µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:20.466] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780456742607]  GET /v1.0/devices/get_info    200 9.590164ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:20.878] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780418720411]  GET /v1.0/recruitment/result_info    200 460.033568ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:20.882] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780418461000]  POST /v1.0/recruitment/get_applied_status    200 463.604246ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:23.465] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780420920999]  GET /v1.0/daily/actual/info    200 3.045607607s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:23.469] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:20] [1798214780457653098]  GET /v1.0/devices/status    200 3.011883807s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:23.570] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:23] [1798214783568268758]  POST /v1.0/devices/multpppoe/get_network_conf    200 1.869684ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:23.574] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:23] [1798214783568050629]  GET /v1.0/devices/get_nic_info    200 5.95272ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:23.699] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:23] [1798214783569234562]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_32 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 129.892267ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:25.087] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:25] [1798214785082582508]  GET /v1.0/devices/multpppoe/status    200 4.630893ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:25.254] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:25] [1798214785081949252]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_20 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 173.172596ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:26.704] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:26] [1798214786701355699]  POST /v1.0/devices/multpppoe/get_network_conf    200 2.560881ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:26.707] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:26] [1798214786701892260]  GET /v1.0/devices/get_nic_info    200 5.356674ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:26.871] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:26] [1798214786701461526]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_32 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 170.812982ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:44.865] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:44] [1798214804367301282]  POST /v1.0/devices/multpppoe/set_dhcp_conf map[account_info:U2FsdGVkX1/tWq0Ing7e2O/7CpoXujEdohpTIAXrFVoOYRKyi1VDDDNuNmudkECgOBorp0PuJdXr9FdbRJhM80zEoGPb1mT0spfPshqdjE8wyULDFQeFOsHRG8yLyBOq key:WT7kwLHsX+aNKSGjuHFdDxsCgCWlFaG4G12CSScqKKHfsTK89Hzan7chfiUXXhym9dSreChVWc9XUgBkg/xtL7kL0DFkq+yuuprpl3l1n0wUGIklFcWqFshDRxOkwfirRhiIcwBOdYiVtitTGNmYidVMUKfa5T7pjepfFVuPSOY= nonastr:938cc733-4b2f-49a6-bbaa-92c1fa6b4c85 sign:6c24f2a3e06f3df093bb000ad30fcf58 timestamp:1.798214806e+09]   200 497.58273ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:46.131] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:46] [1798214806128881698]  GET /v1.0/devices/multpppoe/status    200 3.213931ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:46.332] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:46] [1798214806127534332]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_20 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 204.7377ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:06:47.343] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:06:47] [1798214807340076073]  GET /v1.0/devices/multpppoe/status    200 3.136078ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:08:19.491] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:08:19] [1798214899487475531]  GET /v1.0/devices/multpppoe/status    200 4.172415ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:08:26.498] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 00:08:26] [1798214906497581566]  GET /    404 535.066µs curl/7.29.0 
+
+[2026-12-26 00:08:26.507] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 00:08:26] [1798214906506428551]  GET /    404 259.987µs curl/7.29.0 
+
+[2026-12-26 00:12:28.425] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:28] [1798215148424926122]  GET / expire=1798236745 sign=d36ba7712d6c0353e6ce04e6c9348f975eaf13b9c2262827e30b5c32568c0952  123.183.235.187 404 309.464µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:29.137] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 00:12:29] [1798215149137223408]  GET /umi.dbee9bc0.css  116.132.218.156 404 143.873µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:31.420] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:12:31] [1798215151419457754]  GET /umi.33336036.js  111.63.212.39 404 88.136µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:32.063] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 00:12:32] [1798215152063389596]  GET /vendors.7d4edd8b.chunk.css  116.132.218.156 404 208.079µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:32.081] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:12:32] [1798215152081045780]  GET /vendors.deeb7290.async.js  111.63.212.39 404 100.378µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:32.556] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:32] [1798215152556046602]  GET /layouts__BlankLayout.554f57c5.chunk.css  10.140.0.153 404 154.707µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:32.561] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:32] [1798215152561602767]  GET /layouts__BlankLayout.f7318bd4.async.js  10.140.0.153 404 149.162µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:33.204] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:33] [1798215153204244424]  GET /p__Activation.a5caccce.async.js  10.140.0.153 404 124.942µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:33.835] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:33] [1798215153203762853]  GET /v1.0/om/qrcode  10.140.0.153 200 631.989403ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:34.060] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:12:34] [1798215154060006968]  GET /v1.0/devices/is_activate  111.63.212.39 200 246.405µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:34.543] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:34] [1798215154540334434]  POST /v1.0/captcha/acquire map[nonastr:ZcKieM3PxdQTZrrG sign:7c9b34e33b69f8ad9020a80418d9c89b timestamp:1.798215153e+09] 10.140.0.153 200 2.895965ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:34.802] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:34] [1798215154802282637]  GET /p__Success__Success.e421ee4c.async.js  10.140.0.153 404 86.011µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:34.838] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:34] [1798215154838673875]  GET /p__Success__Success.18a62625.chunk.css  123.183.235.187 404 105.726µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:35.527] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:35] [1798215155527797456]  POST /v1.0/login/validate_token  10.140.0.153 200 82.647µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:35.527] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:35] [1798215155527313824]  GET /static/hot.f34f044a.png  10.140.0.153 404 659.411µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:35.942] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:12:35] [1798215155547414885]  GET /v1.0/recruitment/result_info  111.63.212.39 200 394.961225ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:36.169] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:35] [1798215155660621865]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 508.4322ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:36.279] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:36] [1798215156273064512]  GET /v1.0/devices/get_info  10.140.0.153 200 6.618287ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:39.329] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:36] [1798215156304929772]  GET /v1.0/daily/actual/info  123.183.235.187 200 3.025746314s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:39.528] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:36] [1798215156516271792]  GET /v1.0/devices/status  10.140.0.153 200 3.012160672s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:42.488] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:42] [1798215162487782842]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_on module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 123.183.235.187 200 1.221731ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:42.494] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:41] [1798215161649260725]  POST /v1.0/recruitment/recommend_me map[] 10.140.0.153 200 845.013542ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:43.561] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:12:43] [1798215163100140228]  POST /v1.0/recruitment/get_applied_status  10.140.0.153 200 460.447715ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:12:43.959] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:12:43] [1798215163156471524]  GET /v1.0/recruitment/result_info  123.183.235.187 200 803.44722ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:13:36.788] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:13:36] [1798215216377152779]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 410.926216ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:13:37.676] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:13:36] [1798215216811853456]  GET /v1.0/recruitment/result_info  10.140.0.153 200 865.51975ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:14:38.040] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:14:37] [1798215277426776229]  POST /v1.0/recruitment/get_applied_status  10.140.0.153 200 614.322149ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:14:38.553] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:14:37] [1798215277433529187]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.120297872s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:15:38.953] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:15:38] [1798215338552254014]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 401.302037ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:15:39.042] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:15:38] [1798215338385069382]  GET /v1.0/recruitment/result_info  10.140.0.153 200 656.260643ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:16:40.394] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:16:39] [1798215399916892108]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 477.528683ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:16:40.461] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:16:39] [1798215399834729597]  GET /v1.0/recruitment/result_info  10.140.0.153 200 626.553465ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:17:40.998] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:17:40] [1798215460415495225]  POST /v1.0/recruitment/get_applied_status  10.140.0.153 200 582.86179ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:17:41.362] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:17:40] [1798215460489877698]  GET /v1.0/recruitment/result_info  123.183.235.187 200 872.468147ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:18:41.923] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:18:41] [1798215521353802927]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 569.395199ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:18:42.197] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:18:41] [1798215521311955444]  GET /v1.0/recruitment/result_info  10.140.0.153 200 885.167461ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:19:57.718] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:19:57] [1798215597313645793]  POST /v1.0/recruitment/get_applied_status  10.140.0.153 200 405.023393ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:19:58.053] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:19:57] [1798215597360679543]  GET /v1.0/recruitment/result_info  123.183.235.187 200 692.488687ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:21:57.849] [INFO] [logger_middleware.go:93] 116.132.218.251 - [2026-12-26 00:21:57] [1798215717523343337]  POST /v1.0/recruitment/get_applied_status  116.132.218.251 200 326.359496ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:21:57.988] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:21:57] [1798215717562245894]  GET /v1.0/recruitment/result_info  123.183.235.187 200 426.245835ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:23:58.369] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:23:57] [1798215837565621726]  GET /v1.0/recruitment/result_info  123.183.235.187 200 803.911278ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:24:04.610] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:24:04] [1798215844157284165]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 453.252382ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:25:58.291] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:25:57] [1798215957516058552]  GET /v1.0/recruitment/result_info  10.140.4.216 200 774.152987ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:25:58.752] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:25:58] [1798215958323612188]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 428.85878ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:28:16.967] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:28:16] [1798216096606998889]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 361.102555ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:28:17.719] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:28:17] [1798216097001290453]  GET /v1.0/recruitment/result_info  10.140.4.216 200 718.297178ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:29:17.842] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:29:17] [1798216157392292687]  POST /v1.0/recruitment/get_applied_status  10.140.4.216 200 450.813422ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:29:17.949] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 00:29:17] [1798216157348652989]  GET /v1.0/recruitment/result_info  123.183.235.187 200 600.925556ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:30:59.586] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:30:58] [1798216258478968835]  GET /v1.0/recruitment/result_info  10.140.4.216 200 1.107862007s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:31:00.037] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 00:30:59] [1798216259559554315]  POST /v1.0/recruitment/get_applied_status  123.182.51.78 200 477.746228ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:31:58.272] [INFO] [logger_middleware.go:93] 111.62.168.32 - [2026-12-26 00:31:57] [1798216317386804433]  GET /v1.0/recruitment/result_info  111.62.168.32 200 885.962599ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:31:59.892] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:31:59] [1798216319424942797]  POST /v1.0/recruitment/get_applied_status  10.140.4.216 200 467.829175ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:32:58.158] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:32:57] [1798216377344000632]  GET /v1.0/recruitment/result_info  10.140.4.216 200 814.127342ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:32:58.429] [INFO] [logger_middleware.go:93] 116.132.218.251 - [2026-12-26 00:32:57] [1798216377939428519]  POST /v1.0/recruitment/get_applied_status  116.132.218.251 200 490.630451ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:33:58.814] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:33:58] [1798216438399280133]  POST /v1.0/recruitment/get_applied_status  10.140.4.216 200 415.000229ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:33:59.166] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 00:33:58] [1798216438424422748]  GET /v1.0/recruitment/result_info  123.182.51.78 200 741.945437ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:28.643] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 00:35:28] [1798216528047490742]  GET /v1.0/recruitment/result_info  123.182.51.78 200 595.513445ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:29.091] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:28] [1798216528523938687]  POST /v1.0/recruitment/get_applied_status  10.140.4.216 200 567.576402ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:29.466] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:29] [1798216529466077029]  GET /v1.0/recruitment/maintenance/info  10.140.4.216 200 241.281µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:29.700] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 00:35:29] [1798216529700377858]  GET /v1.0/devices/get_bandwidth  111.63.212.39 200 211.323µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:29.701] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:29] [1798216529700999106]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_13 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 10.140.4.216 200 438.861µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:31.066] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:31] [1798216531066583845]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_14 page_name:p_act] en:product event_id:10012 platform:pc] 10.140.4.216 200 496.606µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:32.135] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:35:32] [1798216532134745009]  POST /v1.0/devices/export_bandwidth/get  10.140.0.153 200 163.478µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:36.303] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:36] [1798216536302755831]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_15 page_name:p_act] en:product event_id:10012 platform:pc] 10.140.4.216 200 953.242µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:39.352] [INFO] [logger_middleware.go:93] 10.140.4.216 - [2026-12-26 00:35:39] [1798216539352638584]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_15 page_name:p_act] en:product event_id:10012 platform:pc] 10.140.4.216 200 447.329µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:39.702] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:35:39] [1798216539300361939]  POST /v1.0/devices/export_bandwidth/set map[line_number:2 per_line_bandwidth:70] 10.140.0.153 200 401.444539ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:35:40.216] [INFO] [logger_middleware.go:93] 10.140.0.153 - [2026-12-26 00:35:40] [1798216540216474121]  POST /v1.0/devices/export_bandwidth/get  10.140.0.153 200 576.757µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:37:53.068] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:37:53] [1798216673065649209]  GET /v1.0/devices/multpppoe/status    200 2.889903ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 00:43:51.814] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 00:43:51] [1798217031812674240]  GET /v1.0/devices/multpppoe/status    200 2.705764ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:17.647] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:17] [1798220597638135965]  GET /v1.0/devices/get_info    200 8.475703ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:17.736] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:17] [1798220597518182991]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_05 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 218.004595ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:18.208] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:18] [1798220598114573337]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_03 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 93.932916ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:18.687] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:18] [1798220598116626564]  POST /v1.0/recruitment/get_applied_status    200 570.914131ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:18.838] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:18] [1798220598114060839]  GET /v1.0/recruitment/result_info    200 724.433294ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:20.651] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:17] [1798220597639942424]  GET /v1.0/devices/status    200 3.011772269s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:23.074] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:22] [1798220602984809367]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_reason module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 90.492959ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:25.655] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:25] [1798220605544764334]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_reason module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 110.709113ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:34.593] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:34] [1798220614591091617]  POST /v1.0/devices/multpppoe/get_network_conf    200 2.279143ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:34.599] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:34] [1798220614593309155]  GET /v1.0/devices/get_nic_info    200 6.202943ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:34.685] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:34] [1798220614590785672]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_32 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 95.0236ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:35.839] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:35] [1798220615836390222]  GET /v1.0/devices/multpppoe/status    200 3.13471ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:35.930] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:35] [1798220615836772530]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_20 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 94.160243ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:37.120] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:37] [1798220617117822199]  GET /v1.0/devices/multpppoe/status    200 2.796988ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 01:43:40.203] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 01:43:40] [1798220620200098103]  GET /v1.0/devices/multpppoe/status    200 2.627354ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 12:15:20.651] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520523265656]  GET /    404 127.37912ms curl/7.29.0 
+
+[2026-12-26 12:15:20.747] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520660015604]  GET /api    404 86.711076ms curl/7.29.0 
+
+[2026-12-26 12:15:20.755] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520755040530]  GET /api/v1    404 45.436µs curl/7.29.0 
+
+[2026-12-26 12:15:20.764] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520764780162]  GET /v1/line    404 51.314µs curl/7.29.0 
+
+[2026-12-26 12:15:20.770] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520770641124]  GET /v1/quality    404 37.633µs curl/7.29.0 
+
+[2026-12-26 12:15:20.783] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520783342161]  GET /v1/stat    404 65.793µs curl/7.29.0 
+
+[2026-12-26 12:15:20.791] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 12:15:20] [1798258520791570867]  GET /device/quality    404 92.116µs curl/7.29.0 
+
+[2026-12-26 16:49:31.438] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:49:31] [1798274971438835042]  GET /    404 585.357µs curl/7.29.0 
+
+[2026-12-26 16:49:31.467] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:49:31] [1798274971455781690]  GET /umi.dbee9bc0.css    404 12.362035ms curl/7.29.0 
+
+[2026-12-26 16:49:31.476] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:49:31] [1798274971476671559]  GET /umi.js    404 61.397µs curl/7.29.0 
+
+[2026-12-26 16:49:31.483] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:49:31] [1798274971483215858]  GET /umi.*.js    404 58.882µs curl/7.29.0 
+
+[2026-12-26 16:49:31.519] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:49:31] [1798274971519857272]  GET /    404 326.266µs curl/7.29.0 
+
+[2026-12-26 16:50:09.986] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:50:09] [1798275009719266463]  GET /umi.33336036.js    404 267.341922ms curl/7.29.0 
+
+[2026-12-26 16:50:22.481] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-26 16:50:22] [1798275022480514711]  GET /umi.33336036.js    404 1.66348ms curl/7.29.0 
+
+[2026-12-26 22:32:15.217] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:15] [1798295535128099098]  GET / expire=1798317133 sign=9a63458d0b096b2e7b4dfaa029cfec77bfd0f6a89bdfe4be73eeaac506172071  123.183.235.187 404 87.640525ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:15.404] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:15] [1798295535401583269]  GET /umi.33336036.js  116.132.218.156 404 3.21343ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:15.408] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:15] [1798295535406248677]  GET /umi.dbee9bc0.css  111.63.212.39 404 1.593153ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:16.392] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:16] [1798295536347204057]  GET /vendors.7d4edd8b.chunk.css  116.132.218.156 404 44.846927ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:16.430] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:16] [1798295536388368164]  GET /layouts__BlankLayout.554f57c5.chunk.css  116.132.218.156 404 41.630141ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:16.477] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:16] [1798295536347974042]  GET /vendors.deeb7290.async.js  111.63.212.39 404 129.87924ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:16.490] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:16] [1798295536481784842]  GET /layouts__BlankLayout.f7318bd4.async.js  123.183.235.187 404 8.779079ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:17.989] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:17] [1798295537977439442]  GET /p__Activation.a5caccce.async.js  111.63.212.39 404 11.844586ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:18.304] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:18] [1798295538005043874]  GET /v1.0/om/qrcode  123.183.235.187 200 299.430997ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:18.409] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:18] [1798295538368843568]  GET /v1.0/devices/is_activate  111.63.212.39 200 41.020532ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:18.657] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:18] [1798295538568653880]  GET /p__Success__Success.e421ee4c.async.js  111.63.212.39 404 88.371168ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:18.716] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:18] [1798295538558233622]  GET /p__Success__Success.18a62625.chunk.css  116.132.218.156 404 157.813524ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:19.054] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:18] [1798295538316894725]  POST /v1.0/captcha/acquire map[nonastr:k6ky53Pyr86c7nw7 sign:1d54518da8ae4229572bb4cfc0e520b4 timestamp:1.798295537e+09] 116.132.218.156 200 737.651232ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:21.051] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:21] [1798295541029324806]  GET /static/hot.f34f044a.png  123.183.235.187 404 21.9022ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:21.317] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:21] [1798295541304385458]  POST /v1.0/login/validate_token  116.132.218.156 200 13.691348ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:21.889] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:32:21] [1798295541777972998]  GET /v1.0/devices/get_info  116.132.218.156 200 111.556852ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:22.251] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:21] [1798295541020557602]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.23098026s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:22.533] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:21] [1798295541315044683]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.217577166s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:24.602] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:21] [1798295541564480387]  GET /v1.0/daily/actual/info  111.63.212.39 200 3.037751691s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:24.708] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:32:21] [1798295541688713193]  GET /v1.0/devices/status  123.183.235.187 200 3.020401418s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:32:44.996] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:32:44] [1798295564944704036]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 111.63.212.39 200 51.693578ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:33:22.184] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:33:21] [1798295601055813856]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.129801818s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:33:24.388] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:33:21] [1798295601310456334]  GET /v1.0/recruitment/result_info  116.132.218.156 200 3.077188463s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:34:22.064] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:34:21] [1798295661096564259]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 968.344661ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:34:22.076] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:34:21] [1798295661076830869]  GET /v1.0/recruitment/result_info  111.63.212.39 200 999.813116ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:35:21.817] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:35:21] [1798295721129858755]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 687.654987ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:35:22.874] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:35:21] [1798295721205311184]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.669720674s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:36:21.682] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:36:21] [1798295781161771102]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 521.165497ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:36:22.066] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:36:21] [1798295781123742509]  GET /v1.0/recruitment/result_info  111.63.212.39 200 943.158422ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:37:22.233] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:37:21] [1798295841157009278]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.076213636s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:37:22.778] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:37:21] [1798295841290381197]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.487826027s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:38:22.837] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:38:21] [1798295901378099522]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.458395067s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:38:22.973] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:38:21] [1798295901163007950]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.809661528s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:39:22.373] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:39:21] [1798295961203981849]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.170039864s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:39:23.412] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:39:21] [1798295961463311648]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.949554776s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:40:23.109] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:40:21] [1798296021215022026]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.894553755s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:40:23.453] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:40:21] [1798296021508254508]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.945028833s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:41:21.780] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:41:21] [1798296081304259778]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 475.468711ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:41:21.914] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:41:21] [1798296081237408633]  GET /v1.0/recruitment/result_info  116.132.218.156 200 676.952581ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:42:23.134] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:42:21] [1798296141258339110]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.875699264s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:42:23.163] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:42:21] [1798296141360853379]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.80351079s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:43:22.749] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:43:21] [1798296201437999708]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.311865366s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:43:22.760] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:43:21] [1798296201274137333]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.486191376s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:44:22.098] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:44:21] [1798296261304416221]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 793.918388ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:44:22.836] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:44:21] [1798296261513519093]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.322634318s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:45:22.497] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:45:21] [1798296321458444651]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.039170294s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:45:22.930] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:45:21] [1798296321317062240]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.612792772s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:46:22.179] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:46:21] [1798296381352368526]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 827.060638ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:46:23.211] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:46:21] [1798296381534382753]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.676404446s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:47:21.975] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:47:21] [1798296441400017731]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 575.28095ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:47:22.688] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:47:21] [1798296441362521072]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.325789839s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:48:21.945] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:48:21] [1798296501362936117]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 582.791804ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:48:22.378] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:48:21] [1798296501465664934]  GET /v1.0/recruitment/result_info  111.63.212.39 200 913.10725ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:49:22.915] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:49:21] [1798296561682586407]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.232285641s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:49:23.094] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:49:21] [1798296561399073790]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.695283908s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:50:22.854] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:50:21] [1798296621413024607]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.44062089s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:50:23.817] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:50:21] [1798296621683981990]  GET /v1.0/recruitment/result_info  123.183.235.187 200 2.133797109s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:51:22.427] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:51:21] [1798296681631116271]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 796.680231ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:51:23.082] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:51:21] [1798296681444552400]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.637320276s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:52:22.334] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:52:21] [1798296741482608190]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 851.805266ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:52:22.987] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:52:21] [1798296741752525745]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.234367252s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:53:22.565] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:53:21] [1798296801670595344]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 894.577553ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:53:22.717] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:53:21] [1798296801483768350]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.234445503s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:20.911] [INFO] [logger_middleware.go:93] 116.132.218.251 - [2026-12-26 22:54:20] [1798296860764814797]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_reason module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 116.132.218.251 200 146.968067ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:22.709] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:54:21] [1798296861743645718]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 966.446793ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:23.857] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:54:21] [1798296861786235521]  GET /v1.0/recruitment/result_info  111.63.212.39 200 2.070091996s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:26.756] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 22:54:26] [1798296866756061632]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 123.182.51.78 200 455.504µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:30.220] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 22:54:30] [1798296870220972156]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 123.182.51.78 200 450.785µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:33.299] [INFO] [logger_middleware.go:93] 111.62.168.32 - [2026-12-26 22:54:33] [1798296873299131227]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 111.62.168.32 200 478.177µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:54:39.757] [INFO] [logger_middleware.go:93] 111.62.168.32 - [2026-12-26 22:54:39] [1798296879756712379]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 111.62.168.32 200 482.625µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:14.352] [INFO] [logger_middleware.go:93] 111.62.168.32 - [2026-12-26 22:55:14] [1798296914352469628]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 111.62.168.32 200 544.917µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:22.490] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:55:21] [1798296921687601819]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 802.461483ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:22.736] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:55:21] [1798296921516397265]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.220574078s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:25.058] [INFO] [logger_middleware.go:93] 116.132.218.251 - [2026-12-26 22:55:25] [1798296925058202322]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 116.132.218.251 200 515.93µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:34.221] [INFO] [logger_middleware.go:93] 111.62.168.32 - [2026-12-26 22:55:34] [1798296934221065442]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 111.62.168.32 200 554.391µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:55:45.362] [INFO] [logger_middleware.go:93] 123.182.51.78 - [2026-12-26 22:55:45] [1798296945302292819]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:device_require module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc] 123.182.51.78 200 60.48708ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:56:22.408] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:56:21] [1798296981544411449]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 864.734849ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:56:23.034] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:56:21] [1798296981650518400]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.383810753s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:57:23.557] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:57:21] [1798297041844849384]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.712857413s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:57:23.781] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:57:21] [1798297041568688545]  GET /v1.0/recruitment/result_info  123.183.235.187 200 2.212746672s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:58:22.685] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:58:21] [1798297101587413088]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.097633114s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:58:23.989] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 22:58:21] [1798297101778451616]  GET /v1.0/recruitment/result_info  111.63.212.39 200 2.210961707s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:59:22.742] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 22:59:21] [1798297161864933728]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 878.075416ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 22:59:22.899] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 22:59:21] [1798297161632219275]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.267398311s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:00:22.538] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:00:21] [1798297221639231728]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 898.950795ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:00:23.278] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:00:21] [1798297221839331940]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.438946858s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:01:23.410] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:01:22] [1798297282067555188]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.343575117s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:01:23.657] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:01:21] [1798297281658859786]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.999161509s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:02:22.540] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:02:21] [1798297341674731099]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 866.241011ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:02:23.896] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:02:21] [1798297341899130266]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.996767568s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:03:22.787] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:03:21] [1798297401876601485]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 910.908053ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:03:23.043] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:03:21] [1798297401690418857]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.35221028s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:04:22.879] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:04:21] [1798297461713494994]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.165169699s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:04:23.732] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:04:21] [1798297461875012655]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.857248631s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:05:23.661] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:05:21] [1798297521985401766]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.676351444s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:05:23.846] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:05:21] [1798297521746064896]  GET /v1.0/recruitment/result_info  116.132.218.156 200 2.099492579s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:06:23.266] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:06:21] [1798297581760763137]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.505971103s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:06:24.502] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:06:21] [1798297581985793891]  GET /v1.0/recruitment/result_info  116.132.218.156 200 2.516458626s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:07:23.578] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:07:22] [1798297642219167159]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.359104653s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:07:23.789] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:07:21] [1798297641786393114]  GET /v1.0/recruitment/result_info  116.132.218.156 200 2.002217041s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:08:22.418] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:08:21] [1798297701824306509]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 593.688013ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:08:23.014] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:08:22] [1798297702352334637]  GET /v1.0/recruitment/result_info  116.132.218.156 200 662.117607ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:09:22.286] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:09:21] [1798297761847664114]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 438.615812ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:09:22.952] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:09:21] [1798297761963196130]  GET /v1.0/recruitment/result_info  111.63.212.39 200 989.008954ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:10:22.877] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:10:21] [1798297821852132582]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.024481903s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:10:23.841] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:10:22] [1798297822105071496]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.735374908s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:11:23.036] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:11:22] [1798297882094463339]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 942.301945ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:11:23.447] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:11:21] [1798297881893833866]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.554021586s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:12:23.400] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:12:22] [1798297942128460603]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.271826308s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:12:23.461] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:12:21] [1798297941913241437]  GET /v1.0/recruitment/result_info  111.63.212.39 200 1.547004975s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:13:22.905] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:13:21] [1798298001931763062]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 974.214439ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:13:23.721] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:13:22] [1798298002142564954]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.578889987s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:14:23.118] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:14:22] [1798298062554432608]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 564.265492ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:14:23.152] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:14:21] [1798298061954961077]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.197694505s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:15:22.847] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:15:21] [1798298121962133585]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 884.849501ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:15:23.165] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:15:22] [1798298122055551931]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.110707686s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:16:23.507] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:16:22] [1798298182249947457]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.258345744s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:16:23.974] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:16:21] [1798298181999395961]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.974855609s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:17:22.529] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:17:22] [1798298242045630099]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 483.891892ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:17:23.206] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:17:22] [1798298242003896714]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.202945209s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:18:23.429] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:18:22] [1798298302225474224]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 1.203905505s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:18:24.681] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:18:22] [1798298302487491205]  GET /v1.0/recruitment/result_info  116.132.218.156 200 2.194525732s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:19:22.587] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:19:22] [1798298362079188674]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 508.810929ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:19:23.535] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:19:22] [1798298362176287454]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.35942961s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:20:23.895] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:20:22] [1798298422926503475]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 969.44681ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:20:24.786] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:20:23] [1798298423213846682]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.57302314s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:22:05.141] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:22:04] [1798298524145417361]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 996.242454ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:22:05.303] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:22:04] [1798298524145581703]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.158038896s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:24:05.728] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:24:04] [1798298644121950384]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.606195619s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:24:07.306] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:24:04] [1798298644121650910]  GET /v1.0/recruitment/result_info  111.63.212.39 200 3.185020806s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:29:37.768] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:29:36] [1798298976032549467]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 1.73583435s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:29:39.358] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:29:36] [1798298976307813294]  GET /v1.0/recruitment/result_info  123.183.235.187 200 3.051207316s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:30:36.626] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:30:35] [1798299035976230266]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 649.629115ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:30:36.786] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:30:35] [1798299035929454397]  GET /v1.0/recruitment/result_info  111.63.212.39 200 856.856084ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:32:04.986] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:32:04] [1798299124152016123]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 834.388867ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:32:05.559] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:32:04] [1798299124152730608]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.407010035s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:34:05.120] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:34:04] [1798299244170792945]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 949.986137ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:34:05.192] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:34:04] [1798299244169259236]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.022850253s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:36:05.181] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:36:04] [1798299364181793452]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 999.806569ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:36:06.041] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:36:04] [1798299364181698388]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.859829222s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:38:05.565] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:38:04] [1798299484246536716]  POST /v1.0/recruitment/get_applied_status  116.132.218.156 200 1.318603411s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:38:06.182] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:38:04] [1798299484246332680]  GET /v1.0/recruitment/result_info  123.183.235.187 200 1.935391698s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:40:04.360] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:40:04] [1798299604001217362]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 358.924596ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:40:04.935] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:40:04] [1798299604001220222]  GET /v1.0/recruitment/result_info  116.132.218.156 200 934.422764ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:00.749] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:00] [1798299660676925129]  GET /v1.0/devices/get_info    200 73.457075ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:00.824] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:00] [1798299660554707415]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_05 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 270.35558ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:03.752] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:00] [1798299660676108993]  GET /v1.0/devices/status    200 3.075832078s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:16.230] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:16] [1798299676197698961]  POST /v1.0/devices/multpppoe/get_network_conf    200 33.48047ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:16.365] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:16] [1798299676196700424]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_32 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 168.87763ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:16.483] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:16] [1798299676197547034]  GET /v1.0/devices/get_nic_info    200 285.643747ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:17.448] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:17] [1798299677445653889]  GET /v1.0/devices/multpppoe/status    200 2.902179ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:17.553] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:17] [1798299677443200946]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_20 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 110.721612ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:22.469] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:22] [1798299682469026409]  POST /v1.0/devices/export_bandwidth/get    200 252.545µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:22.469] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:22] [1798299682469515285]  GET /v1.0/devices/get_bandwidth    200 223.59µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:22.472] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:22] [1798299682472921298]  GET /v1.0/recruitment/maintenance/info    200 272.601µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:22.718] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:22] [1798299682468311557]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_13 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 249.131436ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:23.512] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:23] [1798299683429232912]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_18 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 82.229696ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:24.273] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:24] [1798299684273225210]  GET /v1.0/netdetect/diskCheck/result    200 648.972µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:24.308] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:24] [1798299684271699843]  GET /v1.0/netdetect/packetloss/result    200 36.805315ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:24.313] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:24] [1798299684270232459]  GET /v1.0/netdetect/ikuai/result    200 42.509219ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:24.351] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:24] [1798299684270984635]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_21 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 81.640788ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:26.305] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:23] [1798299683432183534]  GET /v1.0/disk/info    200 2.87246082s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:27.416] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:27] [1798299687415783247]  GET /v1.0/device_op/laptop_config    200 230.092µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:27.416] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:27] [1798299687416667886]  GET /v1.0/recruitment/maintenance/info    200 186.455µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:27.513] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:27] [1798299687415559341]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_24 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 97.91944ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:29.445] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:29] [1798299689444933410]  GET /v1.0/devices/get_ip_info    200 1.061928ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:29.445] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:29] [1798299689445172281]  GET /v1.0/devices/get_allow_pubip_access    200 158.342µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:29.536] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:29] [1798299689444866195]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_06 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 92.905451ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:30.443] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:30] [1798299690436273785]  GET /v1.0/devices/get_info    200 6.637108ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:30.469] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:30] [1798299690390340286]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_05 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 79.275375ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:41:33.446] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-26 23:41:30] [1798299690437369141]  GET /v1.0/devices/status    200 3.00903271s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:42:04.710] [INFO] [logger_middleware.go:93] 111.63.212.39 - [2026-12-26 23:42:04] [1798299724069689979]  POST /v1.0/recruitment/get_applied_status  111.63.212.39 200 640.379286ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:42:05.158] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:42:04] [1798299724069242397]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.088995818s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:44:04.705] [INFO] [logger_middleware.go:93] 123.183.235.187 - [2026-12-26 23:44:04] [1798299844029473638]  POST /v1.0/recruitment/get_applied_status  123.183.235.187 200 675.774282ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-26 23:44:05.566] [INFO] [logger_middleware.go:93] 116.132.218.156 - [2026-12-26 23:44:04] [1798299844029839554]  GET /v1.0/recruitment/result_info  116.132.218.156 200 1.537031338s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 12:22:41.469] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 12:22:41] [1798345361039055401]  GET /v1.0/devices/get_ip_info    200 425.492126ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 12:22:41.722] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 12:22:41] [1798345361039121650]  GET /v1.0/devices/get_allow_pubip_access    200 678.083234ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 12:22:41.864] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 12:22:41] [1798345361039608402]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_06 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 820.01853ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:22:39.079] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:22:38] [1798359758908674888]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_03 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 170.868979ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:22:41.300] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:22:38] [1798359758912539665]  POST /v1.0/recruitment/get_applied_status    200 2.387381245s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:22:41.309] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:22:38] [1798359758910038539]  GET /v1.0/recruitment/result_info    200 2.398926622s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:23:40.521] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:23:38] [1798359818913553019]  POST /v1.0/recruitment/get_applied_status    200 1.608671285s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:23:41.711] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:23:38] [1798359818914803705]  GET /v1.0/recruitment/result_info    200 2.797629918s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:23:55.403] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:23:55] [1798359835125643789]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_reason module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 211.936873ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:24:06.413] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:24:06] [1798359846329649817]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:match_reason module_name:local_web page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 84.59598ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:24:17.651] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:24:17] [1798359857567585240]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_20 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 83.940523ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:24:17.741] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:24:17] [1798359857567079992]  GET /v1.0/devices/multpppoe/status    200 174.67463ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-27 16:24:20.192] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-27 16:24:20] [1798359860188030911]  GET /v1.0/devices/multpppoe/status    200 3.218819ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:46.834] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:46] [1798388146808004149]  POST /v1.0/devices/export_bandwidth/get    200 25.96561ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:46.834] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:46] [1798388146808255841]  GET /v1.0/recruitment/maintenance/info    200 25.974017ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:46.893] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:46] [1798388146808796534]  GET /v1.0/devices/get_bandwidth    200 84.093904ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:47.037] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:46] [1798388146808804459]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_13 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 228.739308ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:49.138] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:49] [1798388149046482785]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_18 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 91.288981ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:51.057] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:50] [1798388150969440795]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_05 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 87.669628ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:51.378] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:51] [1798388151030640535]  GET /v1.0/devices/get_info    200 348.269248ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:51.599] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:49] [1798388149046535706]  GET /v1.0/disk/info    200 2.552702466s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:52.758] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:52] [1798388152758053458]  GET /v1.0/devices/get_allow_pubip_access    200 170.191µs Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:52.776] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:52] [1798388152758917950]  GET /v1.0/devices/get_ip_info    200 17.749981ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:52.900] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:52] [1798388152758648832]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_06 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 141.807002ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:53.553] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:53] [1798388153545692905]  GET /v1.0/devices/get_info    200 8.126855ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:53.585] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:53] [1798388153500018400]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_05 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 85.375867ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:54.048] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:51] [1798388151030061918]  GET /v1.0/devices/status    200 3.017876929s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:54.163] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:54] [1798388154123950465]  POST /v1.0/devices/multpppoe/get_network_conf    200 40.48772ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:54.195] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:54] [1798388154123609272]  GET /v1.0/devices/get_nic_info    200 71.918602ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:54.207] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:54] [1798388154123036404]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_32 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 84.122735ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:55.994] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:55] [1798388155910084939]  POST /v1.0/data_report map[app_id:10008 attributes:map[button_name:btn_03 page_name:p_act sn:<16位SN>] en:product event_id:10012 platform:pc]   200 83.876863ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:57.080] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:54] [1798388154053150470]  GET /v1.0/devices/status    200 3.026728676s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:57.718] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:55] [1798388155913746157]  GET /v1.0/recruitment/result_info    200 1.804781189s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:15:57.841] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:15:55] [1798388155911651666]  POST /v1.0/recruitment/get_applied_status    200 1.930097885s Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:16:56.375] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:16:55] [1798388215958802385]  POST /v1.0/recruitment/get_applied_status    200 417.200245ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:16:56.730] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:16:55] [1798388215958612773]  GET /v1.0/recruitment/result_info    200 772.102514ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:17:56.663] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:17:56] [1798388276204993097]  POST /v1.0/recruitment/get_applied_status    200 459.275925ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:17:56.881] [INFO] [logger_middleware.go:93] 192.168.64.1 - [2026-12-28 00:17:56] [1798388276204487166]  GET /v1.0/recruitment/result_info    200 677.415161ms Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36 Edg/159.0.0.0 
+
+[2026-12-28 00:18:35.981] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-28 00:18:35] [1798388315811723624]  GET /    404 169.972966ms curl/7.29.0 
+
+[2026-12-28 00:18:36.296] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-28 00:18:36] [1798388316059562886]  GET /umi.33336036.js    404 237.051272ms curl/7.29.0 
+
+[2026-12-28 00:18:36.322] [INFO] [logger_middleware.go:93] 127.0.0.1 - [2026-12-28 00:18:36] [1798388316307888249]  GET /umi.dbee9bc0.css    404 14.96912ms curl/7.29.0 
+

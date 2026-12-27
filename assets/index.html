@@ -1,0 +1,225 @@
+<!DOCTYPE html><html lang="en"><head><link rel="stylesheet" href="/umi.dbee9bc0.css"><meta charset="UTF-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=0"><title>设备管理</title><link rel="icon" href="/favicon.png" type="image/x-icon"><script type="text/javascript">if (FileReader.prototype.readAsBinaryString === undefined) {
+      FileReader.prototype.readAsBinaryString = function (fileData) {
+        var binary = "";
+        var pt = this;
+        var reader = new FileReader();
+        reader.onload = function (e) {
+          var bytes = new Uint8Array(reader.result);
+          var length = bytes.byteLength;
+          for (var i = 0; i < length; i++) {
+            binary += String.fromCharCode(bytes[i]);
+          }
+          pt.content = binary;
+          pt.onload();
+        }
+        reader.readAsArrayBuffer(fileData);
+      }
+    }</script><script>window.routerBase = "/";</script></head><body><noscript><div id="show-tip"><div class="page-pop"><div class="page-download"><div class="title-box"><h1>改善你的体验</h1><p>我们使用了最新的技术搭建我们的网站，使我们的网站更快和更容易使用，不幸的是，您的浏览器版本过低，不支持这些技术，下载已下其中一款浏览器，您就可以正常访问了！</p></div><div class="down-list"><ul><li><a href="https://www.baidu.com/s?ie=utf-8&amp;f=3&amp;rsv_bp=0&amp;rsv_idx=1&amp;tn=57095150_1_oem_dg&amp;wd=ie%E6%B5%8F%E8%A7%88%E5%99%A8%E5%AE%98%E6%96%B9%E4%B8%8B%E8%BD%BD&amp;rsv_pq=f3e60856000026a6&amp;rsv_t=cd7fds%2B4FnjnhhgojXDw8h2rKNPM4haoJP23zU3sktPc8BV7kHr9ZwFe0sBw1%2F%2BcQOXNzBlGIyI&amp;rqlang=cn&amp;rsv_enter=1&amp;rsv_sug3=3&amp;rsv_sug1=2&amp;rsv_sug7=101&amp;rsv_sug2=0&amp;prefixsug=ie&amp;rsp=0&amp;inputT=2572&amp;rsv_sug4=4181" target="_blank"><img src="https://box.onethingpcs.com/assets/images/download-ie.png"></a></li><li><a href="https://www.baidu.com/s?ie=utf-8&amp;f=8&amp;rsv_bp=1&amp;rsv_idx=1&amp;tn=57095150_1_oem_dg&amp;wd=chrome%E6%B5%8F%E8%A7%88%E5%99%A8%E5%AE%98%E6%96%B9%E4%B8%8B%E8%BD%BD&amp;oq=chrome%25E6%25B5%258F%25E8%25A7%2588%25E5%2599%25A8%25E5%25AE%2598%25E6%2596%25B9%25E4%25B8%258B%25E8%25BD%25BD&amp;rsv_pq=a4b7c05100000ffe&amp;rsv_t=4062ByK%2FT7WEO1lel1U9gfonMkW1QD%2B%2FEmxHnRNmiLWYqMFD0NUNERRmB3SGxOh8jtEahZxLzbA&amp;rqlang=cn&amp;rsv_enter=0" target="_blank"><img src="https://box.onethingpcs.com/assets/images/download-chrome.png"></a></li><li><a href="https://www.baidu.com/s?ie=utf-8&amp;f=8&amp;rsv_bp=1&amp;rsv_idx=1&amp;tn=57095150_1_oem_dg&amp;wd=ff%E6%B5%8F%E8%A7%88%E5%99%A8%E5%AE%98%E6%96%B9%E4%B8%8B%E8%BD%BD&amp;oq=chrome%25E6%25B5%258F%25E8%25A7%2588%25E5%2599%25A8%25E5%25AE%2598%25E6%2596%25B9%25E4%25B8%258B%25E8%25BD%25BD&amp;rsv_pq=dfd623a800033ca5&amp;rsv_t=d6aaFAEu50m70X%2FryXqkvZFi15UHkI6UXnEI1KyQwFfG162nwnYYGMw5%2FGsnHg4gHwpoF%2BIa3fw&amp;rqlang=cn&amp;rsv_enter=0&amp;rsv_sug3=4&amp;rsv_sug1=4&amp;rsv_sug7=100&amp;rsv_sug2=0&amp;inputT=1469&amp;rsv_sug4=1469" target="_blank"><img src="https://box.onethingpcs.com/assets/images/download-ff.png"></a></li></ul></div></div></div></div></noscript><div id="root"><style>.page-pop {
+        position: fixed;
+        z-index: 10000;
+        left: 0;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.6);
+      }
+
+      .page-download {
+        position: absolute;
+        width: 900px;
+        background: #fff;
+        left: 50%;
+        margin-left: -450px;
+        top: 100px;
+        padding: 100px 0;
+      }
+
+      .page-pop .title-box {
+        text-align: center;
+        margin-bottom: 100px;
+      }
+
+      .page-pop .title-box h1 {
+        font-size: 48px;
+        margin-bottom: 10px;
+        color: #1890FF;
+      }
+
+      .page-pop .title-box p {
+        font-size: 16px;
+        color: #666;
+        width: 700px;
+        margin: 0 auto;
+      }
+
+      .down-list {
+        text-align: center;
+        width: 750px;
+        margin: 0 auto;
+      }
+
+      ul,
+      ol,
+      li {
+        list-style: none;
+      }
+
+      .down-list li {
+        width: 32%;
+        display: inline-block;
+        text-align: center;
+      }
+
+      .down-list li a {
+        width: 96px;
+        height: 96px;
+        display: block;
+        margin: 0 auto;
+      }
+
+      .down-list li a img {
+        display: inline-block;
+      }
+
+      .page-loading-warp {
+        padding: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .ant-spin {
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        color: rgba(0, 0, 0, 0.65);
+        font-size: 14px;
+        font-variant: tabular-nums;
+        line-height: 1.5;
+        list-style: none;
+        -webkit-font-feature-settings: 'tnum';
+        font-feature-settings: 'tnum';
+        position: absolute;
+        display: none;
+        color: #1890ff;
+        text-align: center;
+        vertical-align: middle;
+        opacity: 0;
+        -webkit-transition: -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+        transition: -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+        transition: transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+        transition: transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86),
+          -webkit-transform 0.3s cubic-bezier(0.78, 0.14, 0.15, 0.86);
+      }
+
+      .ant-spin-spinning {
+        position: static;
+        display: inline-block;
+        opacity: 1;
+      }
+
+      .ant-spin-dot {
+        position: relative;
+        display: inline-block;
+        font-size: 20px;
+        width: 20px;
+        height: 20px;
+      }
+
+      .ant-spin-dot-item {
+        position: absolute;
+        display: block;
+        width: 9px;
+        height: 9px;
+        background-color: #1890ff;
+        border-radius: 100%;
+        -webkit-transform: scale(0.75);
+        -ms-transform: scale(0.75);
+        transform: scale(0.75);
+        -webkit-transform-origin: 50% 50%;
+        -ms-transform-origin: 50% 50%;
+        transform-origin: 50% 50%;
+        opacity: 0.3;
+        -webkit-animation: antSpinMove 1s infinite linear alternate;
+        animation: antSpinMove 1s infinite linear alternate;
+      }
+
+      .ant-spin-dot-item:nth-child(1) {
+        top: 0;
+        left: 0;
+      }
+
+      .ant-spin-dot-item:nth-child(2) {
+        top: 0;
+        right: 0;
+        -webkit-animation-delay: 0.4s;
+        animation-delay: 0.4s;
+      }
+
+      .ant-spin-dot-item:nth-child(3) {
+        right: 0;
+        bottom: 0;
+        -webkit-animation-delay: 0.8s;
+        animation-delay: 0.8s;
+      }
+
+      .ant-spin-dot-item:nth-child(4) {
+        bottom: 0;
+        left: 0;
+        -webkit-animation-delay: 1.2s;
+        animation-delay: 1.2s;
+      }
+
+      .ant-spin-dot-spin {
+        -webkit-transform: rotate(45deg);
+        -ms-transform: rotate(45deg);
+        transform: rotate(45deg);
+        -webkit-animation: antRotate 1.2s infinite linear;
+        animation: antRotate 1.2s infinite linear;
+      }
+
+      .ant-spin-lg .ant-spin-dot {
+        font-size: 32px;
+        width: 32px;
+        height: 32px;
+      }
+
+      .ant-spin-lg .ant-spin-dot i {
+        width: 14px;
+        height: 14px;
+      }
+
+      @media all and (-ms-high-contrast: none),
+      (-ms-high-contrast: active) {
+        .ant-spin-blur {
+          background: #fff;
+          opacity: 0.5;
+        }
+      }
+
+      @-webkit-keyframes antSpinMove {
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes antSpinMove {
+        to {
+          opacity: 1;
+        }
+      }
+
+      @-webkit-keyframes antRotate {
+        to {
+          -webkit-transform: rotate(405deg);
+          transform: rotate(405deg);
+        }
+      }
+
+      @keyframes antRotate {
+        to {
+          -webkit-transform: rotate(405deg);
+          transform: rotate(405deg);
+        }
+      }</style><div class="page-loading-warp"><div class="ant-spin ant-spin-lg ant-spin-spinning"><span class="ant-spin-dot ant-spin-dot-spin"><i class="ant-spin-dot-item"></i><i class="ant-spin-dot-item"></i><i class="ant-spin-dot-item"></i><i class="ant-spin-dot-item"></i></span></div></div></div><script src="/umi.33336036.js"></script></body></html>

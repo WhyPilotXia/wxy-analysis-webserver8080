@@ -1,0 +1,10 @@
+HTTP/1.1 200 OK
+Cache-Control: no-cache, no-store, max-age=0, must-revalidate
+Content-Type: application/json; charset=utf-8
+Expires: Thu, 01 Jan 1970 00:00:00 GMT
+Last-Modified: Sun, 27 Dec 2026 16:20:43 GMT
+X-Trace-Id: 1798388443773629060
+Date: Sun, 27 Dec 2026 16:20:44 GMT
+Content-Length: 168
+
+{"code":0,"message":"success","result":{"bizInfoList":null,"recommendInfo":{"is_auto":false,"has_recommend":false,"success_num":0,"fail_num":0,"ts":0},"ts":1798388444}}
