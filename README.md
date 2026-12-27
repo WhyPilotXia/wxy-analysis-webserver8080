@@ -241,3 +241,11 @@ curl -s -m 12 -X POST -H 'Content-Type: application/json' --data-binary '{}' \
 - 左侧 9 个标签与 Hot 角标再次完整可见。
 
 > 脱敏说明：三张截图均不含 SN 与本机公网 IP 明文；网络状态页的 IPv4/IPv6 已打码。与全文一致，访问者 IP、内网 `192.168.64.x` 等保持原样。
+
+---
+
+## 9. License
+
+本仓库的分析文档、整理结论与采集样本采用 [GNU General Public License v3.0](LICENSE)（GPL-3.0）发布，完整条款见 `LICENSE`（FSF 官方原文）。
+
+> 注：`assets/` 下的前端 bundle、CSS、`activation_api.log` 与 `screenshots/` 界面截图为分析所引用的上游原始材料，版权归原权利人所有，仅作研究与说明用途，不因本仓库的 GPL 授权而改变其权属。
